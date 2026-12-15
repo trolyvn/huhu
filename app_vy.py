@@ -111,8 +111,8 @@ def trang_4_phan_cum(returns: pd.DataFrame):
                         yaxis_title="%", height=320, margin=dict(t=50, b=30))
 
     g1, g2 = st.columns(2)
-    g1.plotly_chart(fig_s, use_container_width=True)
-    g2.plotly_chart(fig_c, use_container_width=True)
+    g1.plotly_chart(fig_s)
+    g2.plotly_chart(fig_c)
 
     st.subheader("Hồ sơ các cụm (xếp theo tiền hoàn)")
     bang = pd.DataFrame({
@@ -129,7 +129,7 @@ def trang_4_phan_cum(returns: pd.DataFrame):
         "Ngành nổi bật": hs["nganh_noi_bat"] + " (" + (hs["ty_le_nganh_noi_bat"] * 100).round(0).astype(int).astype(str) + "%)",
         "% COD": (hs["ty_le_cod"] * 100).round(0),
     })
-    st.dataframe(bang, use_container_width=True, hide_index=True)
+    st.dataframe(bang, hide_index=True)
 
     # Cụm đáng chú ý nhất: tiền hoàn/ca cao nhất
     top = hs.loc[hs["tien_hoan_tb_nghin"].idxmax()]
@@ -145,7 +145,7 @@ def trang_4_phan_cum(returns: pd.DataFrame):
         chon = st.multiselect("Lọc theo cụm", sorted(kq["gan_cum"]["cum"].unique()),
                               default=sorted(kq["gan_cum"]["cum"].unique()))
         ds = kq["gan_cum"][kq["gan_cum"]["cum"].isin(chon)]
-        st.dataframe(ds, use_container_width=True, hide_index=True)
+        st.dataframe(ds, hide_index=True)
         st.download_button("Tải CSV ca trả đã gán cụm", ds.to_csv(index=False).encode("utf-8-sig"),
                            "ca_tra_gan_cum.csv", "text/csv")
 
@@ -204,7 +204,7 @@ def trang_5_giai_phap(returns: pd.DataFrame, delivered: pd.DataFrame):
         "Giải pháp": gp["giai_phap"],
         "KPI theo dõi": gp["kpi"],
     })
-    st.dataframe(bang, use_container_width=True, hide_index=True)
+    st.dataframe(bang, hide_index=True)
 
     st.download_button("Tải CSV giải pháp", gp.to_csv(index=False).encode("utf-8-sig"),
                        "giai_phap_tu_dong.csv", "text/csv")

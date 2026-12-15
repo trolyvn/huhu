@@ -5,9 +5,16 @@
 """
 from __future__ import annotations
 
+import sys
+from pathlib import Path
+
+ROOT_DIR = Path(__file__).resolve().parent
+if str(ROOT_DIR) not in sys.path:
+    sys.path.insert(0, str(ROOT_DIR))
+
 import streamlit as st
 
-from utils.data_loader import fmt_int, fmt_pct, fmt_trieu, get_active_data
+from data_loader import fmt_int, fmt_pct, fmt_trieu, get_active_data
 
 st.set_page_config(
     page_title="EcomInsight – Phân tích & Mô phỏng Trả hàng TMĐT",
@@ -23,7 +30,7 @@ if "uploaded_tra_bytes" not in st.session_state:
 pages = {
     "Tổng quan & Dữ liệu": [
         st.Page(
-            "app_pages/p1_tong_quan.py",
+            "p1_tong_quan.py",
             title="Tổng quan hệ thống & Dữ liệu",
             icon=":material/dashboard:",
             url_path="tong-quan",
@@ -35,7 +42,7 @@ pages = {
     ],
     "Phân tích & Chẩn đoán (Phần 4)": [
         st.Page(
-            "app_pages/p2_ty_le_tra_hang.py",
+            "p2_ty_le_tra_hang.py",
             title="4.1 Tỷ lệ trả hàng đa chiều",
             icon=":material/analytics:",
             url_path="ty-le-tra-hang",
@@ -45,7 +52,7 @@ pages = {
             ),
         ),
         st.Page(
-            "app_pages/p3_nguyen_nhan.py",
+            "p3_nguyen_nhan.py",
             title="4.2 Nhóm nguyên nhân & Ngành hàng",
             icon=":material/pie_chart:",
             url_path="nguyen-nhan-tra-hang",
@@ -55,7 +62,7 @@ pages = {
             ),
         ),
         st.Page(
-            "app_pages/p4_phan_cum.py",
+            "p4_phan_cum.py",
             title="4.3 Phân cụm ca trả hàng (K-Means)",
             icon=":material/hub:",
             url_path="phan-cum-kmeans",
@@ -67,7 +74,7 @@ pages = {
     ],
     "Giải pháp & Mô phỏng (Phần 5)": [
         st.Page(
-            "app_pages/p5_giai_phap.py",
+            "p5_giai_phap.py",
             title="5.1 Hệ luật giải pháp tự động",
             icon=":material/lightbulb:",
             url_path="luat-giai-phap",
@@ -77,7 +84,7 @@ pages = {
             ),
         ),
         st.Page(
-            "app_pages/p6_mo_phong.py",
+            "p6_mo_phong.py",
             title="5.2–5.3 Mô phỏng tài chính & Độ nhạy COD",
             icon=":material/calculate:",
             url_path="mo-phong-tai-chinh",
@@ -87,7 +94,7 @@ pages = {
             ),
         ),
         st.Page(
-            "app_pages/p7_uu_tien_json.py",
+            "p7_uu_tien_json.py",
             title="5.4 Lộ trình ưu tiên & Gói JSON AI",
             icon=":material/rocket_launch:",
             url_path="lo-trinh-va-json",
