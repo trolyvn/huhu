@@ -1,0 +1,410 @@
+﻿order_id,return_reason,return_quantity,refund_amount,category,order_source,region,payment_method,days_to_return,nhom_nguyen_nhan,cum,ten_cum
+ORD-000003,Đổi ý không còn nhu cầu sử dụng,1,587000.0,Mỹ phẩm & Chăm sóc da,Mobile App,Bắc,COD,0.0,D,1,"Trả nhanh, giá trị thấp"
+ORD-000008,Sản phẩm không giống mô tả,2,1076000.0,Thời trang Nữ,Shopee,Bắc,MoMo,3.0,A,3,Trả nhiều sản phẩm
+ORD-000012,Sản phẩm không giống mô tả,1,452000.0,Mẹ & Bé,Website,Bắc,Chuyển khoản,0.0,A,1,"Trả nhanh, giá trị thấp"
+ORD-000019,Không vừa kích cỡ (size),1,197000.0,Mẹ & Bé,Website,Nam,VNPay,2.0,A,1,"Trả nhanh, giá trị thấp"
+ORD-000026,Không vừa kích cỡ (size),2,490000.0,Thời trang Nữ,TikTok Shop,Trung,COD,1.0,A,3,Trả nhiều sản phẩm
+ORD-000029,Sản phẩm không giống mô tả,2,1443500.0,Mỹ phẩm & Chăm sóc da,Shopee,Nam,ZaloPay,1.0,A,3,Trả nhiều sản phẩm
+ORD-000041,Sản phẩm bị lỗi kỹ thuật từ nhà sản xuất,1,2770500.0,Điện tử & Phụ kiện,TikTok Shop,Nam,Chuyển khoản,0.0,C,2,"Điện tử giá trị cao bị lỗi, hư hỏng"
+ORD-000049,Không vừa kích cỡ (size),3,1860000.0,Mẹ & Bé,TikTok Shop,Nam,MoMo,0.0,A,3,Trả nhiều sản phẩm
+ORD-000057,Đổi ý không còn nhu cầu sử dụng,1,578000.0,Thời trang Nữ,Shopee,Bắc,COD,7.0,D,4,Trả muộn
+ORD-000058,Thiếu phụ kiện hoặc quà tặng kèm,1,172000.0,Điện tử & Phụ kiện,TikTok Shop,Trung,COD,1.0,B,1,"Trả nhanh, giá trị thấp"
+ORD-000060,Sản phẩm không giống mô tả,2,1246000.0,Mỹ phẩm & Chăm sóc da,Shopee,Trung,COD,5.0,A,4,Trả muộn
+ORD-000065,Đổi ý không còn nhu cầu sử dụng,1,191000.0,Thời trang Nữ,TikTok Shop,Bắc,ZaloPay,0.0,D,1,"Trả nhanh, giá trị thấp"
+ORD-000072,Không vừa kích cỡ (size),1,641000.0,Thời trang Nữ,Facebook,Nam,MoMo,0.0,A,1,"Trả nhanh, giá trị thấp"
+ORD-000081,Giao sai mẫu mã hoặc màu sắc,1,1370000.0,Mỹ phẩm & Chăm sóc da,TikTok Shop,Trung,COD,6.0,B,4,Trả muộn
+ORD-000086,Giao sai mẫu mã hoặc màu sắc,1,261000.0,Mỹ phẩm & Chăm sóc da,Shopee,Nam,MoMo,0.0,B,1,"Trả nhanh, giá trị thấp"
+ORD-000088,Sản phẩm bị lỗi kỹ thuật từ nhà sản xuất,1,963000.0,Nhà cửa & Đời sống,TikTok Shop,Nam,COD,8.0,C,4,Trả muộn
+ORD-000091,Sản phẩm không giống mô tả,1,983000.0,Nhà cửa & Đời sống,TikTok Shop,Bắc,COD,0.0,A,1,"Trả nhanh, giá trị thấp"
+ORD-000092,Sản phẩm bị lỗi kỹ thuật từ nhà sản xuất,1,344000.0,Thực phẩm & Đồ uống,Mobile App,Nam,COD,6.0,C,4,Trả muộn
+ORD-000094,Sản phẩm bị lỗi kỹ thuật từ nhà sản xuất,1,1260500.0,Nhà cửa & Đời sống,Shopee,Nam,ZaloPay,3.0,C,4,Trả muộn
+ORD-000099,Không vừa kích cỡ (size),1,573000.0,Thời trang Nữ,Mobile App,Trung,Chuyển khoản,0.0,A,1,"Trả nhanh, giá trị thấp"
+ORD-000103,Thiếu phụ kiện hoặc quà tặng kèm,1,3682000.0,Điện tử & Phụ kiện,TikTok Shop,Nam,COD,1.0,B,2,"Điện tử giá trị cao bị lỗi, hư hỏng"
+ORD-000104,Sản phẩm không giống mô tả,3,643000.0,Thời trang Nam,Shopee,Nam,COD,1.0,A,3,Trả nhiều sản phẩm
+ORD-000113,Đổi ý không còn nhu cầu sử dụng,1,1000000.0,Thể thao & Du lịch,TikTok Shop,Bắc,COD,3.0,D,4,Trả muộn
+ORD-000114,Đổi ý không còn nhu cầu sử dụng,1,307000.0,Mỹ phẩm & Chăm sóc da,Shopee,Nam,COD,0.0,D,1,"Trả nhanh, giá trị thấp"
+ORD-000126,Sản phẩm không giống mô tả,1,709000.0,Thời trang Nam,Shopee,Bắc,Chuyển khoản,2.0,A,1,"Trả nhanh, giá trị thấp"
+ORD-000127,Không vừa kích cỡ (size),1,722000.0,Thời trang Nam,TikTok Shop,Trung,COD,2.0,A,1,"Trả nhanh, giá trị thấp"
+ORD-000130,Sản phẩm bị lỗi kỹ thuật từ nhà sản xuất,1,245000.0,Mỹ phẩm & Chăm sóc da,Shopee,Nam,COD,1.0,C,1,"Trả nhanh, giá trị thấp"
+ORD-000134,Sản phẩm không giống mô tả,1,1162000.0,Mỹ phẩm & Chăm sóc da,TikTok Shop,Nam,COD,1.0,A,1,"Trả nhanh, giá trị thấp"
+ORD-000137,Đổi ý không còn nhu cầu sử dụng,1,501000.0,Thời trang Nữ,Website,Nam,VNPay,4.0,D,4,Trả muộn
+ORD-000138,Đổi ý không còn nhu cầu sử dụng,1,812000.0,Thể thao & Du lịch,Shopee,Nam,VNPay,1.0,D,1,"Trả nhanh, giá trị thấp"
+ORD-000140,Không vừa kích cỡ (size),2,786000.0,Thời trang Nam,Shopee,Nam,MoMo,8.0,A,4,Trả muộn
+ORD-000153,Không vừa kích cỡ (size),1,822000.0,Thời trang Nam,TikTok Shop,Bắc,MoMo,0.0,A,1,"Trả nhanh, giá trị thấp"
+ORD-000155,Đổi ý không còn nhu cầu sử dụng,2,856000.0,Thời trang Nam,Shopee,Nam,COD,2.0,D,3,Trả nhiều sản phẩm
+ORD-000156,"Hư hỏng, móp méo trong quá trình vận chuyển",1,471000.0,Thực phẩm & Đồ uống,Website,Trung,VNPay,1.0,C,1,"Trả nhanh, giá trị thấp"
+ORD-000157,Không vừa kích cỡ (size),1,500000.0,Mỹ phẩm & Chăm sóc da,Shopee,Bắc,COD,0.0,A,1,"Trả nhanh, giá trị thấp"
+ORD-000163,Giao sai mẫu mã hoặc màu sắc,1,342000.0,Thời trang Nam,Facebook,Nam,Chuyển khoản,1.0,B,1,"Trả nhanh, giá trị thấp"
+ORD-000171,Không vừa kích cỡ (size),1,623000.0,Thời trang Nữ,Shopee,Trung,MoMo,1.0,A,1,"Trả nhanh, giá trị thấp"
+ORD-000180,Không vừa kích cỡ (size),1,428000.0,Thực phẩm & Đồ uống,Shopee,Bắc,COD,2.0,A,1,"Trả nhanh, giá trị thấp"
+ORD-000185,Đổi ý không còn nhu cầu sử dụng,1,470000.0,Thời trang Nam,TikTok Shop,Trung,MoMo,1.0,D,1,"Trả nhanh, giá trị thấp"
+ORD-000187,Giao sai mẫu mã hoặc màu sắc,2,2894000.0,Điện tử & Phụ kiện,TikTok Shop,Trung,MoMo,4.0,B,2,"Điện tử giá trị cao bị lỗi, hư hỏng"
+ORD-000199,Không vừa kích cỡ (size),2,2790000.0,Mỹ phẩm & Chăm sóc da,Shopee,Nam,Chuyển khoản,1.0,A,3,Trả nhiều sản phẩm
+ORD-000201,"Hư hỏng, móp méo trong quá trình vận chuyển",3,3633000.0,Nhà cửa & Đời sống,Shopee,Bắc,COD,3.0,C,3,Trả nhiều sản phẩm
+ORD-000204,Đổi ý không còn nhu cầu sử dụng,1,426000.0,Thời trang Nữ,Shopee,Nam,COD,0.0,D,1,"Trả nhanh, giá trị thấp"
+ORD-000211,Đổi ý không còn nhu cầu sử dụng,1,230000.0,Thời trang Nam,TikTok Shop,Trung,MoMo,2.0,D,1,"Trả nhanh, giá trị thấp"
+ORD-000212,Sản phẩm không giống mô tả,1,173000.0,Thực phẩm & Đồ uống,Mobile App,Trung,COD,0.0,A,1,"Trả nhanh, giá trị thấp"
+ORD-000218,Sản phẩm bị lỗi kỹ thuật từ nhà sản xuất,1,223000.0,Nhà cửa & Đời sống,Shopee,Nam,COD,2.0,C,1,"Trả nhanh, giá trị thấp"
+ORD-000221,Đổi ý không còn nhu cầu sử dụng,2,880000.0,Thời trang Nam,Facebook,Bắc,COD,5.0,D,4,Trả muộn
+ORD-000227,"Hư hỏng, móp méo trong quá trình vận chuyển",1,561000.0,Mỹ phẩm & Chăm sóc da,Shopee,Nam,VNPay,1.0,C,1,"Trả nhanh, giá trị thấp"
+ORD-000238,"Hư hỏng, móp méo trong quá trình vận chuyển",1,166000.0,Thực phẩm & Đồ uống,Shopee,Nam,VNPay,5.0,C,4,Trả muộn
+ORD-000239,Sản phẩm không giống mô tả,1,1335000.0,Mẹ & Bé,TikTok Shop,Trung,COD,1.0,A,1,"Trả nhanh, giá trị thấp"
+ORD-000240,Giao sai mẫu mã hoặc màu sắc,1,713000.0,Thời trang Nữ,Facebook,Trung,Chuyển khoản,1.0,B,1,"Trả nhanh, giá trị thấp"
+ORD-000245,Sản phẩm không giống mô tả,1,919000.0,Thời trang Nam,Shopee,Bắc,MoMo,0.0,A,1,"Trả nhanh, giá trị thấp"
+ORD-000249,Sản phẩm không giống mô tả,1,1459000.0,Thể thao & Du lịch,Shopee,Bắc,ZaloPay,2.0,A,1,"Trả nhanh, giá trị thấp"
+ORD-000252,Giao sai mẫu mã hoặc màu sắc,1,150000.0,Thời trang Nam,Shopee,Bắc,COD,3.0,B,4,Trả muộn
+ORD-000257,Đổi ý không còn nhu cầu sử dụng,1,164000.0,Thực phẩm & Đồ uống,Website,Bắc,VNPay,1.0,D,1,"Trả nhanh, giá trị thấp"
+ORD-000273,Đổi ý không còn nhu cầu sử dụng,1,693000.0,Thời trang Nam,Mobile App,Bắc,COD,0.0,D,1,"Trả nhanh, giá trị thấp"
+ORD-000275,Thiếu phụ kiện hoặc quà tặng kèm,1,1799000.0,Nhà cửa & Đời sống,Shopee,Trung,COD,4.0,B,4,Trả muộn
+ORD-000280,Sản phẩm bị lỗi kỹ thuật từ nhà sản xuất,1,924000.0,Nhà cửa & Đời sống,Mobile App,Trung,COD,0.0,C,1,"Trả nhanh, giá trị thấp"
+ORD-000285,Không vừa kích cỡ (size),1,505000.0,Thời trang Nữ,Shopee,Nam,Chuyển khoản,1.0,A,1,"Trả nhanh, giá trị thấp"
+ORD-000293,"Hư hỏng, móp méo trong quá trình vận chuyển",2,657000.0,Điện tử & Phụ kiện,TikTok Shop,Bắc,COD,2.0,C,3,Trả nhiều sản phẩm
+ORD-000301,Giao sai mẫu mã hoặc màu sắc,1,929000.0,Mỹ phẩm & Chăm sóc da,Shopee,Nam,COD,0.0,B,1,"Trả nhanh, giá trị thấp"
+ORD-000308,Sản phẩm bị lỗi kỹ thuật từ nhà sản xuất,1,280000.0,Thời trang Nam,Shopee,Nam,COD,0.0,C,1,"Trả nhanh, giá trị thấp"
+ORD-000315,Sản phẩm không giống mô tả,1,811000.0,Thời trang Nam,TikTok Shop,Trung,MoMo,1.0,A,1,"Trả nhanh, giá trị thấp"
+ORD-000317,"Hư hỏng, móp méo trong quá trình vận chuyển",2,860000.0,Nhà cửa & Đời sống,TikTok Shop,Bắc,Chuyển khoản,1.0,C,3,Trả nhiều sản phẩm
+ORD-000321,Thiếu phụ kiện hoặc quà tặng kèm,1,468000.0,Thực phẩm & Đồ uống,Shopee,Bắc,Chuyển khoản,0.0,B,1,"Trả nhanh, giá trị thấp"
+ORD-000323,Sản phẩm không giống mô tả,1,302000.0,Mẹ & Bé,Shopee,Bắc,COD,4.0,A,4,Trả muộn
+ORD-000327,Không vừa kích cỡ (size),1,840000.0,Thời trang Nữ,Shopee,Bắc,COD,3.0,A,4,Trả muộn
+ORD-000331,Đổi ý không còn nhu cầu sử dụng,2,389000.0,Thời trang Nữ,TikTok Shop,Bắc,MoMo,7.0,D,4,Trả muộn
+ORD-000332,"Hư hỏng, móp méo trong quá trình vận chuyển",2,6581000.0,Điện tử & Phụ kiện,Website,Nam,MoMo,1.0,C,2,"Điện tử giá trị cao bị lỗi, hư hỏng"
+ORD-000335,Không vừa kích cỡ (size),1,649000.0,Thời trang Nữ,Website,Bắc,COD,1.0,A,1,"Trả nhanh, giá trị thấp"
+ORD-000336,Đổi ý không còn nhu cầu sử dụng,1,1047000.0,Mẹ & Bé,Website,Bắc,MoMo,2.0,D,1,"Trả nhanh, giá trị thấp"
+ORD-000338,"Hư hỏng, móp méo trong quá trình vận chuyển",1,1122500.0,Nhà cửa & Đời sống,TikTok Shop,Trung,Chuyển khoản,0.0,C,1,"Trả nhanh, giá trị thấp"
+ORD-000345,"Hư hỏng, móp méo trong quá trình vận chuyển",1,91000.0,Thời trang Nữ,Website,Bắc,COD,0.0,C,1,"Trả nhanh, giá trị thấp"
+ORD-000348,Giao sai mẫu mã hoặc màu sắc,1,572000.0,Mỹ phẩm & Chăm sóc da,Facebook,Bắc,Chuyển khoản,0.0,B,1,"Trả nhanh, giá trị thấp"
+ORD-000354,Sản phẩm không giống mô tả,1,725000.0,Thời trang Nam,Shopee,Nam,COD,0.0,A,1,"Trả nhanh, giá trị thấp"
+ORD-000355,Đổi ý không còn nhu cầu sử dụng,1,278000.0,Thể thao & Du lịch,TikTok Shop,Bắc,COD,0.0,D,1,"Trả nhanh, giá trị thấp"
+ORD-000364,Đổi ý không còn nhu cầu sử dụng,1,743000.0,Mỹ phẩm & Chăm sóc da,Shopee,Bắc,COD,0.0,D,1,"Trả nhanh, giá trị thấp"
+ORD-000375,Đổi ý không còn nhu cầu sử dụng,1,423750.0,Mỹ phẩm & Chăm sóc da,Facebook,Trung,Chuyển khoản,1.0,D,1,"Trả nhanh, giá trị thấp"
+ORD-000376,Giao sai mẫu mã hoặc màu sắc,1,304000.0,Thời trang Nữ,Shopee,Trung,COD,3.0,B,4,Trả muộn
+ORD-000377,Sản phẩm không giống mô tả,2,382000.0,Mỹ phẩm & Chăm sóc da,Shopee,Bắc,Thẻ tín dụng,8.0,A,4,Trả muộn
+ORD-000381,Không vừa kích cỡ (size),1,227000.0,Thời trang Nữ,Shopee,Trung,VNPay,2.0,A,1,"Trả nhanh, giá trị thấp"
+ORD-000385,Sản phẩm không giống mô tả,1,1010000.0,Mỹ phẩm & Chăm sóc da,Shopee,Nam,MoMo,2.0,A,1,"Trả nhanh, giá trị thấp"
+ORD-000389,Đổi ý không còn nhu cầu sử dụng,1,311000.0,Thực phẩm & Đồ uống,Facebook,Bắc,VNPay,4.0,D,4,Trả muộn
+ORD-000394,Không vừa kích cỡ (size),2,1183000.0,Thực phẩm & Đồ uống,Website,Bắc,COD,1.0,A,3,Trả nhiều sản phẩm
+ORD-000396,Đổi ý không còn nhu cầu sử dụng,2,425000.0,Mỹ phẩm & Chăm sóc da,Shopee,Bắc,COD,1.0,D,3,Trả nhiều sản phẩm
+ORD-000399,"Hư hỏng, móp méo trong quá trình vận chuyển",1,2686500.0,Điện tử & Phụ kiện,Shopee,Nam,ZaloPay,2.0,C,2,"Điện tử giá trị cao bị lỗi, hư hỏng"
+ORD-000401,Thiếu phụ kiện hoặc quà tặng kèm,1,2182000.0,Điện tử & Phụ kiện,TikTok Shop,Bắc,COD,0.0,B,2,"Điện tử giá trị cao bị lỗi, hư hỏng"
+ORD-000403,Thiếu phụ kiện hoặc quà tặng kèm,1,1191000.0,Mỹ phẩm & Chăm sóc da,Website,Bắc,COD,3.0,B,4,Trả muộn
+ORD-000407,"Hư hỏng, móp méo trong quá trình vận chuyển",3,4562000.0,Thể thao & Du lịch,Shopee,Bắc,MoMo,1.0,C,2,"Điện tử giá trị cao bị lỗi, hư hỏng"
+ORD-000416,Sản phẩm không giống mô tả,1,1510000.0,Mẹ & Bé,Facebook,Nam,COD,7.0,A,4,Trả muộn
+ORD-000425,Sản phẩm bị lỗi kỹ thuật từ nhà sản xuất,1,4338000.0,Điện tử & Phụ kiện,Shopee,Nam,Chuyển khoản,1.0,C,2,"Điện tử giá trị cao bị lỗi, hư hỏng"
+ORD-000428,Sản phẩm bị lỗi kỹ thuật từ nhà sản xuất,1,1100000.0,Điện tử & Phụ kiện,Shopee,Nam,COD,2.0,C,1,"Trả nhanh, giá trị thấp"
+ORD-000432,Sản phẩm không giống mô tả,1,555000.0,Thực phẩm & Đồ uống,Facebook,Bắc,MoMo,1.0,A,1,"Trả nhanh, giá trị thấp"
+ORD-000434,"Hư hỏng, móp méo trong quá trình vận chuyển",1,1453000.0,Mẹ & Bé,Shopee,Nam,COD,3.0,C,4,Trả muộn
+ORD-000446,"Hư hỏng, móp méo trong quá trình vận chuyển",1,587000.0,Nhà cửa & Đời sống,TikTok Shop,Bắc,COD,4.0,C,4,Trả muộn
+ORD-000449,Không vừa kích cỡ (size),1,339000.0,Thời trang Nữ,Shopee,Nam,Chuyển khoản,1.0,A,1,"Trả nhanh, giá trị thấp"
+ORD-000450,Sản phẩm bị lỗi kỹ thuật từ nhà sản xuất,1,230666.66666666663,Mẹ & Bé,Shopee,Nam,COD,2.0,C,1,"Trả nhanh, giá trị thấp"
+ORD-000453,Không vừa kích cỡ (size),1,868000.0,Thời trang Nam,Website,Bắc,COD,0.0,A,1,"Trả nhanh, giá trị thấp"
+ORD-000456,Sản phẩm không giống mô tả,1,165000.0,Nhà cửa & Đời sống,TikTok Shop,Nam,COD,1.0,A,1,"Trả nhanh, giá trị thấp"
+ORD-000466,Giao sai mẫu mã hoặc màu sắc,1,355000.0,Mỹ phẩm & Chăm sóc da,TikTok Shop,Bắc,COD,3.0,B,4,Trả muộn
+ORD-000468,Giao sai mẫu mã hoặc màu sắc,1,353000.0,Mỹ phẩm & Chăm sóc da,Shopee,Nam,Chuyển khoản,2.0,B,1,"Trả nhanh, giá trị thấp"
+ORD-000473,Sản phẩm không giống mô tả,1,286000.0,Thời trang Nam,Shopee,Bắc,COD,4.0,A,4,Trả muộn
+ORD-000475,Sản phẩm không giống mô tả,1,1829000.0,Điện tử & Phụ kiện,TikTok Shop,Nam,COD,1.0,A,1,"Trả nhanh, giá trị thấp"
+ORD-000490,Đổi ý không còn nhu cầu sử dụng,1,807000.0,Thời trang Nữ,TikTok Shop,Trung,VNPay,4.0,D,4,Trả muộn
+ORD-000498,Không vừa kích cỡ (size),1,175500.0,Thời trang Nam,Shopee,Trung,COD,0.0,A,1,"Trả nhanh, giá trị thấp"
+ORD-000514,Sản phẩm không giống mô tả,1,1867000.0,Nhà cửa & Đời sống,TikTok Shop,Bắc,COD,5.0,A,4,Trả muộn
+ORD-000519,"Hư hỏng, móp méo trong quá trình vận chuyển",1,1222000.0,Thể thao & Du lịch,Shopee,Bắc,VNPay,1.0,C,1,"Trả nhanh, giá trị thấp"
+ORD-000521,Giao sai mẫu mã hoặc màu sắc,1,520000.0,Mỹ phẩm & Chăm sóc da,Mobile App,Trung,COD,1.0,B,1,"Trả nhanh, giá trị thấp"
+ORD-000524,Giao sai mẫu mã hoặc màu sắc,1,1826000.0,Thể thao & Du lịch,Shopee,Nam,COD,1.0,B,1,"Trả nhanh, giá trị thấp"
+ORD-000528,Giao sai mẫu mã hoặc màu sắc,1,970000.0,Thể thao & Du lịch,TikTok Shop,Bắc,COD,3.0,B,4,Trả muộn
+ORD-000532,"Hư hỏng, móp méo trong quá trình vận chuyển",2,260000.0,Thực phẩm & Đồ uống,Website,Bắc,MoMo,0.0,C,3,Trả nhiều sản phẩm
+ORD-000539,Sản phẩm không giống mô tả,1,1412000.0,Thể thao & Du lịch,TikTok Shop,Nam,COD,0.0,A,1,"Trả nhanh, giá trị thấp"
+ORD-000542,Sản phẩm bị lỗi kỹ thuật từ nhà sản xuất,1,1851000.0,Nhà cửa & Đời sống,Mobile App,Nam,COD,4.0,C,4,Trả muộn
+ORD-000545,Sản phẩm không giống mô tả,1,621000.0,Thời trang Nữ,Mobile App,Nam,MoMo,1.0,A,1,"Trả nhanh, giá trị thấp"
+ORD-000547,"Hư hỏng, móp méo trong quá trình vận chuyển",1,237000.0,Điện tử & Phụ kiện,TikTok Shop,Bắc,MoMo,6.0,C,4,Trả muộn
+ORD-000564,Thiếu phụ kiện hoặc quà tặng kèm,1,1477000.0,Mẹ & Bé,Mobile App,Nam,MoMo,1.0,B,1,"Trả nhanh, giá trị thấp"
+ORD-000566,Sản phẩm bị lỗi kỹ thuật từ nhà sản xuất,1,838000.0,Thời trang Nam,Shopee,Nam,Chuyển khoản,0.0,C,1,"Trả nhanh, giá trị thấp"
+ORD-000567,Sản phẩm bị lỗi kỹ thuật từ nhà sản xuất,1,770000.0,Thể thao & Du lịch,Shopee,Bắc,COD,1.0,C,1,"Trả nhanh, giá trị thấp"
+ORD-000568,Không vừa kích cỡ (size),2,2018000.0,Mẹ & Bé,Shopee,Bắc,MoMo,2.0,A,3,Trả nhiều sản phẩm
+ORD-000570,Không vừa kích cỡ (size),1,735000.0,Thời trang Nữ,TikTok Shop,Bắc,VNPay,2.0,A,1,"Trả nhanh, giá trị thấp"
+ORD-000573,Sản phẩm không giống mô tả,1,543000.0,Mỹ phẩm & Chăm sóc da,TikTok Shop,Nam,COD,2.0,A,1,"Trả nhanh, giá trị thấp"
+ORD-000574,Đổi ý không còn nhu cầu sử dụng,1,416000.0,Mẹ & Bé,TikTok Shop,Bắc,Chuyển khoản,0.0,D,1,"Trả nhanh, giá trị thấp"
+ORD-000576,Sản phẩm bị lỗi kỹ thuật từ nhà sản xuất,1,3207000.0,Điện tử & Phụ kiện,Shopee,Bắc,MoMo,0.0,C,2,"Điện tử giá trị cao bị lỗi, hư hỏng"
+ORD-000580,Không vừa kích cỡ (size),1,653000.0,Thể thao & Du lịch,Shopee,Nam,COD,3.0,A,4,Trả muộn
+ORD-000591,Sản phẩm không giống mô tả,1,518000.0,Mẹ & Bé,Shopee,Nam,Chuyển khoản,1.0,A,1,"Trả nhanh, giá trị thấp"
+ORD-000594,Thiếu phụ kiện hoặc quà tặng kèm,1,508000.0,Thời trang Nữ,Mobile App,Trung,Chuyển khoản,1.0,B,1,"Trả nhanh, giá trị thấp"
+ORD-000602,Sản phẩm không giống mô tả,1,734000.0,Thời trang Nữ,TikTok Shop,Trung,ZaloPay,9.0,A,4,Trả muộn
+ORD-000603,Không vừa kích cỡ (size),1,558000.0,Thời trang Nữ,Facebook,Nam,Thẻ tín dụng,2.0,A,1,"Trả nhanh, giá trị thấp"
+ORD-000604,Giao sai mẫu mã hoặc màu sắc,1,1716000.0,Mẹ & Bé,Mobile App,Bắc,MoMo,0.0,B,1,"Trả nhanh, giá trị thấp"
+ORD-000607,Đổi ý không còn nhu cầu sử dụng,1,578000.0,Thực phẩm & Đồ uống,TikTok Shop,Bắc,COD,1.0,D,1,"Trả nhanh, giá trị thấp"
+ORD-000611,"Hư hỏng, móp méo trong quá trình vận chuyển",1,389333.3333333333,Thực phẩm & Đồ uống,TikTok Shop,Trung,COD,2.0,C,1,"Trả nhanh, giá trị thấp"
+ORD-000624,Thiếu phụ kiện hoặc quà tặng kèm,1,1925000.0,Thể thao & Du lịch,Mobile App,Trung,COD,1.0,B,1,"Trả nhanh, giá trị thấp"
+ORD-000626,Không vừa kích cỡ (size),1,1676000.0,Thể thao & Du lịch,Website,Bắc,COD,0.0,A,1,"Trả nhanh, giá trị thấp"
+ORD-000627,Đổi ý không còn nhu cầu sử dụng,1,1954000.0,Thể thao & Du lịch,TikTok Shop,Nam,COD,0.0,D,1,"Trả nhanh, giá trị thấp"
+ORD-000634,Sản phẩm không giống mô tả,2,389000.0,Thực phẩm & Đồ uống,Shopee,Nam,COD,1.0,A,3,Trả nhiều sản phẩm
+ORD-000640,Thiếu phụ kiện hoặc quà tặng kèm,1,1105000.0,Thể thao & Du lịch,Shopee,Bắc,COD,5.0,B,4,Trả muộn
+ORD-000649,Không vừa kích cỡ (size),1,164000.0,Thời trang Nữ,Website,Nam,COD,5.0,A,4,Trả muộn
+ORD-000651,Thiếu phụ kiện hoặc quà tặng kèm,1,458000.0,Thực phẩm & Đồ uống,Shopee,Bắc,COD,1.0,B,1,"Trả nhanh, giá trị thấp"
+ORD-000657,Không vừa kích cỡ (size),1,417000.0,Thời trang Nữ,Mobile App,Bắc,COD,3.0,A,4,Trả muộn
+ORD-000658,Đổi ý không còn nhu cầu sử dụng,1,607333.3333333334,Thời trang Nữ,TikTok Shop,Nam,MoMo,0.0,D,1,"Trả nhanh, giá trị thấp"
+ORD-000666,Không vừa kích cỡ (size),1,106000.0,Mẹ & Bé,TikTok Shop,Nam,COD,8.0,A,4,Trả muộn
+ORD-000672,"Hư hỏng, móp méo trong quá trình vận chuyển",1,544000.0,Thực phẩm & Đồ uống,Shopee,Bắc,COD,5.0,C,4,Trả muộn
+ORD-000676,Sản phẩm bị lỗi kỹ thuật từ nhà sản xuất,1,1274000.0,Nhà cửa & Đời sống,Shopee,Bắc,COD,0.0,C,1,"Trả nhanh, giá trị thấp"
+ORD-000677,Sản phẩm không giống mô tả,1,759000.0,Thời trang Nữ,Website,Nam,COD,0.0,A,1,"Trả nhanh, giá trị thấp"
+ORD-000681,Giao sai mẫu mã hoặc màu sắc,2,673000.0,Thực phẩm & Đồ uống,Website,Bắc,ZaloPay,2.0,B,3,Trả nhiều sản phẩm
+ORD-000686,Sản phẩm bị lỗi kỹ thuật từ nhà sản xuất,2,6653000.0,Điện tử & Phụ kiện,TikTok Shop,Bắc,COD,1.0,C,2,"Điện tử giá trị cao bị lỗi, hư hỏng"
+ORD-000687,Sản phẩm không giống mô tả,1,893000.0,Nhà cửa & Đời sống,TikTok Shop,Nam,COD,0.0,A,1,"Trả nhanh, giá trị thấp"
+ORD-000690,Đổi ý không còn nhu cầu sử dụng,1,349333.3333333333,Mỹ phẩm & Chăm sóc da,TikTok Shop,Bắc,MoMo,2.0,D,1,"Trả nhanh, giá trị thấp"
+ORD-000696,"Hư hỏng, móp méo trong quá trình vận chuyển",1,1140000.0,Mỹ phẩm & Chăm sóc da,TikTok Shop,Bắc,COD,0.0,C,1,"Trả nhanh, giá trị thấp"
+ORD-000704,Sản phẩm bị lỗi kỹ thuật từ nhà sản xuất,1,861000.0,Điện tử & Phụ kiện,TikTok Shop,Bắc,COD,0.0,C,1,"Trả nhanh, giá trị thấp"
+ORD-000709,"Hư hỏng, móp méo trong quá trình vận chuyển",1,564000.0,Thể thao & Du lịch,Website,Trung,COD,3.0,C,4,Trả muộn
+ORD-000710,"Hư hỏng, móp méo trong quá trình vận chuyển",1,753000.0,Mỹ phẩm & Chăm sóc da,Shopee,Bắc,MoMo,1.0,C,1,"Trả nhanh, giá trị thấp"
+ORD-000716,Đổi ý không còn nhu cầu sử dụng,1,1013000.0,Mẹ & Bé,TikTok Shop,Trung,ZaloPay,5.0,D,4,Trả muộn
+ORD-000718,Thiếu phụ kiện hoặc quà tặng kèm,3,2634000.0,Mỹ phẩm & Chăm sóc da,TikTok Shop,Trung,COD,0.0,B,3,Trả nhiều sản phẩm
+ORD-000721,Giao sai mẫu mã hoặc màu sắc,1,262000.0,Thực phẩm & Đồ uống,Shopee,Bắc,Chuyển khoản,6.0,B,4,Trả muộn
+ORD-000722,Sản phẩm bị lỗi kỹ thuật từ nhà sản xuất,2,532000.0,Thực phẩm & Đồ uống,Website,Bắc,COD,1.0,C,3,Trả nhiều sản phẩm
+ORD-000723,Sản phẩm bị lỗi kỹ thuật từ nhà sản xuất,2,1500666.6666666667,Thời trang Nữ,Mobile App,Bắc,ZaloPay,1.0,C,3,Trả nhiều sản phẩm
+ORD-000735,Thiếu phụ kiện hoặc quà tặng kèm,1,2266000.0,Thể thao & Du lịch,Website,Trung,COD,4.0,B,4,Trả muộn
+ORD-000743,Sản phẩm bị lỗi kỹ thuật từ nhà sản xuất,1,753000.0,Thể thao & Du lịch,Shopee,Bắc,MoMo,2.0,C,1,"Trả nhanh, giá trị thấp"
+ORD-000744,Đổi ý không còn nhu cầu sử dụng,1,151000.0,Thời trang Nữ,Shopee,Bắc,ZaloPay,2.0,D,1,"Trả nhanh, giá trị thấp"
+ORD-000745,Đổi ý không còn nhu cầu sử dụng,1,165000.0,Thực phẩm & Đồ uống,Shopee,Bắc,COD,1.0,D,1,"Trả nhanh, giá trị thấp"
+ORD-000746,"Hư hỏng, móp méo trong quá trình vận chuyển",1,545000.0,Thực phẩm & Đồ uống,TikTok Shop,Nam,Chuyển khoản,3.0,C,4,Trả muộn
+ORD-000747,Thiếu phụ kiện hoặc quà tặng kèm,1,2280000.0,Điện tử & Phụ kiện,Shopee,Bắc,MoMo,2.0,B,2,"Điện tử giá trị cao bị lỗi, hư hỏng"
+ORD-000749,Đổi ý không còn nhu cầu sử dụng,2,1173000.0,Mỹ phẩm & Chăm sóc da,TikTok Shop,Nam,ZaloPay,3.0,D,3,Trả nhiều sản phẩm
+ORD-000761,"Hư hỏng, móp méo trong quá trình vận chuyển",1,444000.0,Thực phẩm & Đồ uống,Website,Bắc,MoMo,2.0,C,1,"Trả nhanh, giá trị thấp"
+ORD-000765,Đổi ý không còn nhu cầu sử dụng,2,231333.3333333333,Thực phẩm & Đồ uống,Shopee,Bắc,COD,1.0,D,3,Trả nhiều sản phẩm
+ORD-000768,Không vừa kích cỡ (size),1,524000.0,Thời trang Nam,Website,Nam,COD,1.0,A,1,"Trả nhanh, giá trị thấp"
+ORD-000775,Giao sai mẫu mã hoặc màu sắc,1,701000.0,Thời trang Nữ,TikTok Shop,Nam,COD,1.0,B,1,"Trả nhanh, giá trị thấp"
+ORD-000776,Không vừa kích cỡ (size),2,2082500.0,Mỹ phẩm & Chăm sóc da,TikTok Shop,Nam,VNPay,0.0,A,3,Trả nhiều sản phẩm
+ORD-000777,Sản phẩm bị lỗi kỹ thuật từ nhà sản xuất,1,621000.0,Mỹ phẩm & Chăm sóc da,Mobile App,Bắc,COD,7.0,C,4,Trả muộn
+ORD-000781,Đổi ý không còn nhu cầu sử dụng,1,1901000.0,Điện tử & Phụ kiện,Mobile App,Nam,COD,3.0,D,4,Trả muộn
+ORD-000785,Sản phẩm không giống mô tả,1,544000.0,Mẹ & Bé,Mobile App,Nam,COD,0.0,A,1,"Trả nhanh, giá trị thấp"
+ORD-000788,Đổi ý không còn nhu cầu sử dụng,1,572000.0,Thời trang Nữ,TikTok Shop,Bắc,COD,6.0,D,4,Trả muộn
+ORD-000794,Không vừa kích cỡ (size),1,1191000.0,Mẹ & Bé,Shopee,Nam,MoMo,5.0,A,4,Trả muộn
+ORD-000796,"Hư hỏng, móp méo trong quá trình vận chuyển",1,807500.0,Thời trang Nam,TikTok Shop,Trung,Chuyển khoản,3.0,C,4,Trả muộn
+ORD-000797,Sản phẩm bị lỗi kỹ thuật từ nhà sản xuất,1,638500.0,Mỹ phẩm & Chăm sóc da,TikTok Shop,Bắc,COD,2.0,C,1,"Trả nhanh, giá trị thấp"
+ORD-000799,Sản phẩm không giống mô tả,1,91000.0,Thời trang Nữ,Shopee,Bắc,VNPay,1.0,A,1,"Trả nhanh, giá trị thấp"
+ORD-000803,Thiếu phụ kiện hoặc quà tặng kèm,1,307000.0,Thời trang Nữ,Website,Nam,COD,1.0,B,1,"Trả nhanh, giá trị thấp"
+ORD-000809,Giao sai mẫu mã hoặc màu sắc,1,350000.0,Thể thao & Du lịch,Website,Nam,COD,1.0,B,1,"Trả nhanh, giá trị thấp"
+ORD-000810,Sản phẩm không giống mô tả,2,1101000.0,Mỹ phẩm & Chăm sóc da,TikTok Shop,Bắc,COD,7.0,A,4,Trả muộn
+ORD-000820,"Hư hỏng, móp méo trong quá trình vận chuyển",1,773333.3333333334,Nhà cửa & Đời sống,Facebook,Nam,COD,3.0,C,4,Trả muộn
+ORD-000822,Sản phẩm bị lỗi kỹ thuật từ nhà sản xuất,1,2146000.0,Nhà cửa & Đời sống,TikTok Shop,Bắc,COD,1.0,C,2,"Điện tử giá trị cao bị lỗi, hư hỏng"
+ORD-000834,Thiếu phụ kiện hoặc quà tặng kèm,2,655000.0,Mẹ & Bé,TikTok Shop,Nam,COD,3.0,B,3,Trả nhiều sản phẩm
+ORD-000835,Đổi ý không còn nhu cầu sử dụng,1,507000.0,Thực phẩm & Đồ uống,Shopee,Trung,COD,0.0,D,1,"Trả nhanh, giá trị thấp"
+ORD-000836,Sản phẩm bị lỗi kỹ thuật từ nhà sản xuất,2,465333.3333333333,Thời trang Nữ,Shopee,Bắc,COD,0.0,C,3,Trả nhiều sản phẩm
+ORD-000845,"Hư hỏng, móp méo trong quá trình vận chuyển",2,2462000.0,Thể thao & Du lịch,Website,Bắc,MoMo,1.0,C,2,"Điện tử giá trị cao bị lỗi, hư hỏng"
+ORD-000847,Giao sai mẫu mã hoặc màu sắc,1,320000.0,Mỹ phẩm & Chăm sóc da,Shopee,Trung,COD,1.0,B,1,"Trả nhanh, giá trị thấp"
+ORD-000858,Sản phẩm bị lỗi kỹ thuật từ nhà sản xuất,1,1203000.0,Thể thao & Du lịch,Shopee,Nam,COD,1.0,C,1,"Trả nhanh, giá trị thấp"
+ORD-000865,"Hư hỏng, móp méo trong quá trình vận chuyển",3,5064000.0,Mẹ & Bé,TikTok Shop,Bắc,VNPay,0.0,C,2,"Điện tử giá trị cao bị lỗi, hư hỏng"
+ORD-000867,Đổi ý không còn nhu cầu sử dụng,2,1429000.0,Thời trang Nam,Website,Nam,MoMo,1.0,D,3,Trả nhiều sản phẩm
+ORD-000870,"Hư hỏng, móp méo trong quá trình vận chuyển",3,2236000.0,Nhà cửa & Đời sống,Shopee,Bắc,MoMo,2.0,C,3,Trả nhiều sản phẩm
+ORD-000875,"Hư hỏng, móp méo trong quá trình vận chuyển",1,2368000.0,Điện tử & Phụ kiện,Shopee,Trung,COD,2.0,C,2,"Điện tử giá trị cao bị lỗi, hư hỏng"
+ORD-000880,Sản phẩm bị lỗi kỹ thuật từ nhà sản xuất,1,284000.0,Mẹ & Bé,Shopee,Trung,COD,4.0,C,4,Trả muộn
+ORD-000883,Đổi ý không còn nhu cầu sử dụng,1,236000.0,Mỹ phẩm & Chăm sóc da,TikTok Shop,Nam,MoMo,1.0,D,1,"Trả nhanh, giá trị thấp"
+ORD-000885,Giao sai mẫu mã hoặc màu sắc,1,424000.0,Thời trang Nữ,Shopee,Nam,COD,1.0,B,1,"Trả nhanh, giá trị thấp"
+ORD-000892,Đổi ý không còn nhu cầu sử dụng,1,960000.0,Mỹ phẩm & Chăm sóc da,TikTok Shop,Trung,COD,0.0,D,1,"Trả nhanh, giá trị thấp"
+ORD-000900,Sản phẩm không giống mô tả,2,900666.6666666666,Điện tử & Phụ kiện,Website,Trung,COD,0.0,A,3,Trả nhiều sản phẩm
+ORD-000908,Không vừa kích cỡ (size),1,1132000.0,Mỹ phẩm & Chăm sóc da,TikTok Shop,Nam,COD,0.0,A,1,"Trả nhanh, giá trị thấp"
+ORD-000912,"Hư hỏng, móp méo trong quá trình vận chuyển",1,2255000.0,Điện tử & Phụ kiện,Website,Bắc,COD,2.0,C,2,"Điện tử giá trị cao bị lỗi, hư hỏng"
+ORD-000913,"Hư hỏng, móp méo trong quá trình vận chuyển",1,173000.0,Thời trang Nam,TikTok Shop,Nam,COD,1.0,C,1,"Trả nhanh, giá trị thấp"
+ORD-000916,Giao sai mẫu mã hoặc màu sắc,1,286000.0,Thực phẩm & Đồ uống,TikTok Shop,Bắc,COD,1.0,B,1,"Trả nhanh, giá trị thấp"
+ORD-000927,Không vừa kích cỡ (size),1,741000.0,Thời trang Nữ,Shopee,Trung,COD,1.0,A,1,"Trả nhanh, giá trị thấp"
+ORD-000929,Sản phẩm không giống mô tả,1,244000.0,Mỹ phẩm & Chăm sóc da,Shopee,Nam,Chuyển khoản,1.0,A,1,"Trả nhanh, giá trị thấp"
+ORD-000931,Sản phẩm không giống mô tả,1,670000.0,Mỹ phẩm & Chăm sóc da,TikTok Shop,Bắc,ZaloPay,2.0,A,1,"Trả nhanh, giá trị thấp"
+ORD-000935,Đổi ý không còn nhu cầu sử dụng,1,89000.0,Mỹ phẩm & Chăm sóc da,TikTok Shop,Bắc,MoMo,0.0,D,1,"Trả nhanh, giá trị thấp"
+ORD-000936,Giao sai mẫu mã hoặc màu sắc,2,489000.0,Thời trang Nữ,Shopee,Nam,MoMo,2.0,B,3,Trả nhiều sản phẩm
+ORD-000937,Sản phẩm không giống mô tả,1,1669000.0,Thể thao & Du lịch,TikTok Shop,Bắc,COD,0.0,A,1,"Trả nhanh, giá trị thấp"
+ORD-000942,Sản phẩm bị lỗi kỹ thuật từ nhà sản xuất,3,3751000.0,Nhà cửa & Đời sống,Shopee,Nam,VNPay,0.0,C,3,Trả nhiều sản phẩm
+ORD-000951,Đổi ý không còn nhu cầu sử dụng,1,565333.3333333334,Thể thao & Du lịch,Shopee,Nam,Chuyển khoản,4.0,D,4,Trả muộn
+ORD-000956,"Hư hỏng, móp méo trong quá trình vận chuyển",1,2094000.0,Thể thao & Du lịch,Website,Bắc,COD,1.0,C,2,"Điện tử giá trị cao bị lỗi, hư hỏng"
+ORD-000966,Không vừa kích cỡ (size),1,405000.0,Thời trang Nam,Shopee,Bắc,COD,2.0,A,1,"Trả nhanh, giá trị thấp"
+ORD-000967,Không vừa kích cỡ (size),1,728000.0,Thời trang Nữ,TikTok Shop,Bắc,COD,2.0,A,1,"Trả nhanh, giá trị thấp"
+ORD-000974,Sản phẩm không giống mô tả,1,114000.0,Mỹ phẩm & Chăm sóc da,Website,Trung,COD,0.0,A,1,"Trả nhanh, giá trị thấp"
+ORD-000982,Sản phẩm không giống mô tả,1,1695000.0,Mẹ & Bé,TikTok Shop,Nam,COD,1.0,A,1,"Trả nhanh, giá trị thấp"
+ORD-000988,"Hư hỏng, móp méo trong quá trình vận chuyển",2,1280666.6666666667,Thời trang Nam,Shopee,Trung,COD,2.0,C,3,Trả nhiều sản phẩm
+ORD-000990,Sản phẩm không giống mô tả,1,129000.0,Nhà cửa & Đời sống,TikTok Shop,Nam,COD,0.0,A,1,"Trả nhanh, giá trị thấp"
+ORD-000992,Không vừa kích cỡ (size),1,286000.0,Mỹ phẩm & Chăm sóc da,Shopee,Trung,COD,0.0,A,1,"Trả nhanh, giá trị thấp"
+ORD-000997,Giao sai mẫu mã hoặc màu sắc,2,4383333.333333333,Điện tử & Phụ kiện,Facebook,Bắc,COD,1.0,B,2,"Điện tử giá trị cao bị lỗi, hư hỏng"
+ORD-001002,Sản phẩm bị lỗi kỹ thuật từ nhà sản xuất,1,167000.0,Nhà cửa & Đời sống,Mobile App,Bắc,VNPay,6.0,C,4,Trả muộn
+ORD-001005,Đổi ý không còn nhu cầu sử dụng,1,53000.0,Thực phẩm & Đồ uống,TikTok Shop,Nam,Chuyển khoản,2.0,D,1,"Trả nhanh, giá trị thấp"
+ORD-001009,Thiếu phụ kiện hoặc quà tặng kèm,1,1922333.3333333333,Nhà cửa & Đời sống,TikTok Shop,Bắc,Chuyển khoản,0.0,B,1,"Trả nhanh, giá trị thấp"
+ORD-001017,Giao sai mẫu mã hoặc màu sắc,1,969000.0,Mỹ phẩm & Chăm sóc da,TikTok Shop,Bắc,ZaloPay,3.0,B,4,Trả muộn
+ORD-001027,Không vừa kích cỡ (size),1,401000.0,Thời trang Nam,Mobile App,Bắc,MoMo,0.0,A,1,"Trả nhanh, giá trị thấp"
+ORD-001044,Không vừa kích cỡ (size),1,1538000.0,Thể thao & Du lịch,Shopee,Nam,COD,5.0,A,4,Trả muộn
+ORD-001050,Không vừa kích cỡ (size),2,1259000.0,Thời trang Nam,Website,Bắc,Chuyển khoản,0.0,A,3,Trả nhiều sản phẩm
+ORD-001071,Sản phẩm không giống mô tả,1,429000.0,Thời trang Nữ,Shopee,Nam,MoMo,0.0,A,1,"Trả nhanh, giá trị thấp"
+ORD-001075,"Hư hỏng, móp méo trong quá trình vận chuyển",2,3376000.0,Nhà cửa & Đời sống,Shopee,Trung,COD,1.0,C,2,"Điện tử giá trị cao bị lỗi, hư hỏng"
+ORD-001083,Sản phẩm không giống mô tả,1,331000.0,Thực phẩm & Đồ uống,Shopee,Nam,Thẻ tín dụng,0.0,A,1,"Trả nhanh, giá trị thấp"
+ORD-001084,"Hư hỏng, móp méo trong quá trình vận chuyển",1,427000.0,Mẹ & Bé,Shopee,Nam,MoMo,1.0,C,1,"Trả nhanh, giá trị thấp"
+ORD-001096,Giao sai mẫu mã hoặc màu sắc,1,211000.0,Thời trang Nam,Shopee,Bắc,ZaloPay,2.0,B,1,"Trả nhanh, giá trị thấp"
+ORD-001099,Sản phẩm bị lỗi kỹ thuật từ nhà sản xuất,3,680000.0,Thực phẩm & Đồ uống,TikTok Shop,Trung,COD,3.0,C,3,Trả nhiều sản phẩm
+ORD-001107,Sản phẩm không giống mô tả,1,374000.0,Thực phẩm & Đồ uống,TikTok Shop,Bắc,VNPay,4.0,A,4,Trả muộn
+ORD-001108,Giao sai mẫu mã hoặc màu sắc,1,1031000.0,Mỹ phẩm & Chăm sóc da,Shopee,Nam,COD,1.0,B,1,"Trả nhanh, giá trị thấp"
+ORD-001112,Đổi ý không còn nhu cầu sử dụng,1,1362000.0,Mẹ & Bé,Facebook,Bắc,COD,3.0,D,4,Trả muộn
+ORD-001114,Đổi ý không còn nhu cầu sử dụng,1,172000.0,Thời trang Nam,Mobile App,Bắc,COD,3.0,D,4,Trả muộn
+ORD-001116,Giao sai mẫu mã hoặc màu sắc,1,1071000.0,Mẹ & Bé,Shopee,Trung,COD,4.0,B,4,Trả muộn
+ORD-001119,Không vừa kích cỡ (size),1,304000.0,Thời trang Nam,Website,Nam,ZaloPay,0.0,A,1,"Trả nhanh, giá trị thấp"
+ORD-001120,Giao sai mẫu mã hoặc màu sắc,1,1632000.0,Mẹ & Bé,Website,Trung,Chuyển khoản,0.0,B,1,"Trả nhanh, giá trị thấp"
+ORD-001127,Đổi ý không còn nhu cầu sử dụng,1,266000.0,Thực phẩm & Đồ uống,TikTok Shop,Bắc,COD,1.0,D,1,"Trả nhanh, giá trị thấp"
+ORD-001131,Không vừa kích cỡ (size),1,346000.0,Thời trang Nữ,Website,Nam,COD,1.0,A,1,"Trả nhanh, giá trị thấp"
+ORD-001142,Sản phẩm bị lỗi kỹ thuật từ nhà sản xuất,1,1813000.0,Nhà cửa & Đời sống,TikTok Shop,Bắc,COD,0.0,C,1,"Trả nhanh, giá trị thấp"
+ORD-001147,Đổi ý không còn nhu cầu sử dụng,1,459000.0,Thời trang Nam,Shopee,Nam,MoMo,1.0,D,1,"Trả nhanh, giá trị thấp"
+ORD-001149,Sản phẩm bị lỗi kỹ thuật từ nhà sản xuất,1,797000.0,Thời trang Nam,Mobile App,Bắc,COD,4.0,C,4,Trả muộn
+ORD-001151,Sản phẩm không giống mô tả,2,576000.0,Mỹ phẩm & Chăm sóc da,TikTok Shop,Bắc,COD,0.0,A,3,Trả nhiều sản phẩm
+ORD-001152,"Hư hỏng, móp méo trong quá trình vận chuyển",1,2593333.333333333,Điện tử & Phụ kiện,Website,Bắc,COD,1.0,C,2,"Điện tử giá trị cao bị lỗi, hư hỏng"
+ORD-001160,Giao sai mẫu mã hoặc màu sắc,1,965000.0,Nhà cửa & Đời sống,Shopee,Nam,Chuyển khoản,1.0,B,1,"Trả nhanh, giá trị thấp"
+ORD-001161,Không vừa kích cỡ (size),1,259000.0,Thời trang Nam,Mobile App,Trung,COD,2.0,A,1,"Trả nhanh, giá trị thấp"
+ORD-001168,Sản phẩm không giống mô tả,2,1365333.3333333333,Nhà cửa & Đời sống,Shopee,Nam,COD,2.0,A,3,Trả nhiều sản phẩm
+ORD-001169,Sản phẩm không giống mô tả,1,1508000.0,Thể thao & Du lịch,TikTok Shop,Nam,MoMo,0.0,A,1,"Trả nhanh, giá trị thấp"
+ORD-001170,Không vừa kích cỡ (size),1,240000.0,Mẹ & Bé,Shopee,Nam,COD,1.0,A,1,"Trả nhanh, giá trị thấp"
+ORD-001177,"Hư hỏng, móp méo trong quá trình vận chuyển",1,482000.0,Thời trang Nữ,Shopee,Bắc,ZaloPay,1.0,C,1,"Trả nhanh, giá trị thấp"
+ORD-001191,"Hư hỏng, móp méo trong quá trình vận chuyển",1,3977000.0,Điện tử & Phụ kiện,Facebook,Nam,COD,0.0,C,2,"Điện tử giá trị cao bị lỗi, hư hỏng"
+ORD-001192,"Hư hỏng, móp méo trong quá trình vận chuyển",1,343250.0,Thời trang Nữ,Shopee,Bắc,COD,1.0,C,1,"Trả nhanh, giá trị thấp"
+ORD-001196,Thiếu phụ kiện hoặc quà tặng kèm,3,2542500.0,Mẹ & Bé,Shopee,Bắc,MoMo,3.0,B,3,Trả nhiều sản phẩm
+ORD-001199,Sản phẩm bị lỗi kỹ thuật từ nhà sản xuất,1,1428000.0,Nhà cửa & Đời sống,Shopee,Bắc,COD,0.0,C,1,"Trả nhanh, giá trị thấp"
+ORD-001204,Giao sai mẫu mã hoặc màu sắc,1,1515000.0,Thể thao & Du lịch,TikTok Shop,Nam,COD,3.0,B,4,Trả muộn
+ORD-001210,"Hư hỏng, móp méo trong quá trình vận chuyển",1,100000.0,Thực phẩm & Đồ uống,Shopee,Bắc,COD,3.0,C,4,Trả muộn
+ORD-001212,Sản phẩm bị lỗi kỹ thuật từ nhà sản xuất,1,356000.0,Thời trang Nam,TikTok Shop,Bắc,COD,3.0,C,4,Trả muộn
+ORD-001226,Sản phẩm bị lỗi kỹ thuật từ nhà sản xuất,2,2008666.6666666667,Mỹ phẩm & Chăm sóc da,TikTok Shop,Nam,ZaloPay,8.0,C,4,Trả muộn
+ORD-001231,Thiếu phụ kiện hoặc quà tặng kèm,1,214000.0,Mỹ phẩm & Chăm sóc da,TikTok Shop,Nam,COD,0.0,B,1,"Trả nhanh, giá trị thấp"
+ORD-001238,Sản phẩm bị lỗi kỹ thuật từ nhà sản xuất,1,598000.0,Mỹ phẩm & Chăm sóc da,Website,Nam,Chuyển khoản,0.0,C,1,"Trả nhanh, giá trị thấp"
+ORD-001239,"Hư hỏng, móp méo trong quá trình vận chuyển",1,1910000.0,Điện tử & Phụ kiện,Shopee,Bắc,ZaloPay,1.0,C,2,"Điện tử giá trị cao bị lỗi, hư hỏng"
+ORD-001246,Đổi ý không còn nhu cầu sử dụng,1,426000.0,Thể thao & Du lịch,Shopee,Bắc,MoMo,2.0,D,1,"Trả nhanh, giá trị thấp"
+ORD-001249,Giao sai mẫu mã hoặc màu sắc,1,719000.0,Mỹ phẩm & Chăm sóc da,Website,Bắc,MoMo,2.0,B,1,"Trả nhanh, giá trị thấp"
+ORD-001251,Đổi ý không còn nhu cầu sử dụng,1,1122000.0,Mẹ & Bé,Website,Nam,MoMo,4.0,D,4,Trả muộn
+ORD-001253,Đổi ý không còn nhu cầu sử dụng,1,755000.0,Thời trang Nam,Website,Nam,COD,0.0,D,1,"Trả nhanh, giá trị thấp"
+ORD-001259,"Hư hỏng, móp méo trong quá trình vận chuyển",1,1003000.0,Nhà cửa & Đời sống,Shopee,Trung,COD,2.0,C,1,"Trả nhanh, giá trị thấp"
+ORD-001265,"Hư hỏng, móp méo trong quá trình vận chuyển",1,2041000.0,Điện tử & Phụ kiện,TikTok Shop,Nam,COD,2.0,C,2,"Điện tử giá trị cao bị lỗi, hư hỏng"
+ORD-001266,Không vừa kích cỡ (size),4,1275000.0,Thời trang Nam,TikTok Shop,Nam,MoMo,1.0,A,3,Trả nhiều sản phẩm
+ORD-001270,Sản phẩm không giống mô tả,1,777000.0,Thời trang Nam,TikTok Shop,Nam,COD,2.0,A,1,"Trả nhanh, giá trị thấp"
+ORD-001272,Sản phẩm bị lỗi kỹ thuật từ nhà sản xuất,1,348000.0,Nhà cửa & Đời sống,TikTok Shop,Trung,Thẻ tín dụng,2.0,C,1,"Trả nhanh, giá trị thấp"
+ORD-001278,Không vừa kích cỡ (size),1,613000.0,Thời trang Nữ,Shopee,Trung,COD,0.0,A,1,"Trả nhanh, giá trị thấp"
+ORD-001284,Sản phẩm không giống mô tả,1,159000.0,Mỹ phẩm & Chăm sóc da,Mobile App,Trung,Chuyển khoản,0.0,A,1,"Trả nhanh, giá trị thấp"
+ORD-001286,Đổi ý không còn nhu cầu sử dụng,1,2219333.333333333,Thể thao & Du lịch,TikTok Shop,Bắc,Chuyển khoản,6.0,D,4,Trả muộn
+ORD-001288,Không vừa kích cỡ (size),1,1154000.0,Mỹ phẩm & Chăm sóc da,Shopee,Trung,COD,1.0,A,1,"Trả nhanh, giá trị thấp"
+ORD-001298,Đổi ý không còn nhu cầu sử dụng,1,761000.0,Thời trang Nam,Facebook,Bắc,COD,2.0,D,1,"Trả nhanh, giá trị thấp"
+ORD-001300,Sản phẩm không giống mô tả,3,3131250.0,Mỹ phẩm & Chăm sóc da,TikTok Shop,Nam,COD,2.0,A,3,Trả nhiều sản phẩm
+ORD-001307,"Hư hỏng, móp méo trong quá trình vận chuyển",4,5410000.0,Mỹ phẩm & Chăm sóc da,Shopee,Trung,Chuyển khoản,0.0,C,3,Trả nhiều sản phẩm
+ORD-001310,"Hư hỏng, móp méo trong quá trình vận chuyển",1,1264000.0,Nhà cửa & Đời sống,Mobile App,Bắc,Chuyển khoản,1.0,C,1,"Trả nhanh, giá trị thấp"
+ORD-001317,Đổi ý không còn nhu cầu sử dụng,1,782000.0,Nhà cửa & Đời sống,TikTok Shop,Nam,MoMo,0.0,D,1,"Trả nhanh, giá trị thấp"
+ORD-001320,Thiếu phụ kiện hoặc quà tặng kèm,1,226000.0,Nhà cửa & Đời sống,Mobile App,Nam,COD,2.0,B,1,"Trả nhanh, giá trị thấp"
+ORD-001323,Sản phẩm không giống mô tả,1,1279000.0,Mỹ phẩm & Chăm sóc da,Shopee,Nam,Chuyển khoản,1.0,A,1,"Trả nhanh, giá trị thấp"
+ORD-001326,"Hư hỏng, móp méo trong quá trình vận chuyển",1,1576500.0,Nhà cửa & Đời sống,Shopee,Nam,Thẻ tín dụng,1.0,C,1,"Trả nhanh, giá trị thấp"
+ORD-001339,Sản phẩm không giống mô tả,1,2047000.0,Thể thao & Du lịch,Shopee,Trung,Chuyển khoản,0.0,A,1,"Trả nhanh, giá trị thấp"
+ORD-001340,Sản phẩm bị lỗi kỹ thuật từ nhà sản xuất,2,1725000.0,Mẹ & Bé,Shopee,Nam,COD,0.0,C,3,Trả nhiều sản phẩm
+ORD-001341,Sản phẩm bị lỗi kỹ thuật từ nhà sản xuất,1,304000.0,Mẹ & Bé,Facebook,Trung,COD,1.0,C,1,"Trả nhanh, giá trị thấp"
+ORD-001343,Giao sai mẫu mã hoặc màu sắc,1,434000.0,Thực phẩm & Đồ uống,Shopee,Nam,COD,0.0,B,1,"Trả nhanh, giá trị thấp"
+ORD-001352,Giao sai mẫu mã hoặc màu sắc,1,3221000.0,Điện tử & Phụ kiện,TikTok Shop,Nam,MoMo,0.0,B,2,"Điện tử giá trị cao bị lỗi, hư hỏng"
+ORD-001354,Giao sai mẫu mã hoặc màu sắc,2,676500.0,Thời trang Nam,Shopee,Bắc,COD,1.0,B,3,Trả nhiều sản phẩm
+ORD-001357,"Hư hỏng, móp méo trong quá trình vận chuyển",1,168666.66666666666,Thực phẩm & Đồ uống,Shopee,Bắc,COD,0.0,C,1,"Trả nhanh, giá trị thấp"
+ORD-001358,Sản phẩm bị lỗi kỹ thuật từ nhà sản xuất,1,1110000.0,Nhà cửa & Đời sống,Website,Bắc,VNPay,0.0,C,1,"Trả nhanh, giá trị thấp"
+ORD-001360,Đổi ý không còn nhu cầu sử dụng,1,512000.0,Thời trang Nam,Shopee,Nam,COD,1.0,D,1,"Trả nhanh, giá trị thấp"
+ORD-001364,Sản phẩm không giống mô tả,1,470000.0,Mẹ & Bé,Facebook,Nam,COD,2.0,A,1,"Trả nhanh, giá trị thấp"
+ORD-001371,Không vừa kích cỡ (size),2,441000.0,Thời trang Nam,Website,Bắc,ZaloPay,0.0,A,3,Trả nhiều sản phẩm
+ORD-001374,"Hư hỏng, móp méo trong quá trình vận chuyển",1,586500.0,Mỹ phẩm & Chăm sóc da,Facebook,Bắc,COD,1.0,C,1,"Trả nhanh, giá trị thấp"
+ORD-001375,Đổi ý không còn nhu cầu sử dụng,1,2117666.6666666665,Thể thao & Du lịch,TikTok Shop,Nam,COD,0.0,D,1,"Trả nhanh, giá trị thấp"
+ORD-001377,Không vừa kích cỡ (size),1,722000.0,Thời trang Nữ,Shopee,Trung,COD,1.0,A,1,"Trả nhanh, giá trị thấp"
+ORD-001382,Giao sai mẫu mã hoặc màu sắc,1,1028000.0,Mỹ phẩm & Chăm sóc da,Shopee,Nam,COD,4.0,B,4,Trả muộn
+ORD-001383,Đổi ý không còn nhu cầu sử dụng,1,1358000.0,Mỹ phẩm & Chăm sóc da,Facebook,Nam,MoMo,5.0,D,4,Trả muộn
+ORD-001387,Không vừa kích cỡ (size),1,361000.0,Mỹ phẩm & Chăm sóc da,TikTok Shop,Nam,Chuyển khoản,0.0,A,1,"Trả nhanh, giá trị thấp"
+ORD-001389,"Hư hỏng, móp méo trong quá trình vận chuyển",1,411000.0,Thực phẩm & Đồ uống,Shopee,Nam,Thẻ tín dụng,0.0,C,1,"Trả nhanh, giá trị thấp"
+ORD-001396,Không vừa kích cỡ (size),1,187000.0,Mỹ phẩm & Chăm sóc da,Mobile App,Trung,COD,0.0,A,1,"Trả nhanh, giá trị thấp"
+ORD-001409,Không vừa kích cỡ (size),1,553000.0,Thời trang Nữ,Shopee,Nam,COD,2.0,A,1,"Trả nhanh, giá trị thấp"
+ORD-001416,Đổi ý không còn nhu cầu sử dụng,1,1150000.0,Nhà cửa & Đời sống,Mobile App,Bắc,COD,0.0,D,1,"Trả nhanh, giá trị thấp"
+ORD-001418,Giao sai mẫu mã hoặc màu sắc,2,230000.0,Thời trang Nam,Facebook,Bắc,COD,0.0,B,3,Trả nhiều sản phẩm
+ORD-001425,Đổi ý không còn nhu cầu sử dụng,1,455000.0,Thể thao & Du lịch,TikTok Shop,Bắc,ZaloPay,3.0,D,4,Trả muộn
+ORD-001428,Không vừa kích cỡ (size),1,434000.0,Thời trang Nữ,TikTok Shop,Bắc,ZaloPay,1.0,A,1,"Trả nhanh, giá trị thấp"
+ORD-001434,Không vừa kích cỡ (size),1,447000.0,Thực phẩm & Đồ uống,Mobile App,Bắc,COD,1.0,A,1,"Trả nhanh, giá trị thấp"
+ORD-001436,Sản phẩm bị lỗi kỹ thuật từ nhà sản xuất,1,1075000.0,Mỹ phẩm & Chăm sóc da,Website,Trung,MoMo,5.0,C,4,Trả muộn
+ORD-001440,"Hư hỏng, móp méo trong quá trình vận chuyển",1,876000.0,Nhà cửa & Đời sống,TikTok Shop,Nam,COD,0.0,C,1,"Trả nhanh, giá trị thấp"
+ORD-001454,Không vừa kích cỡ (size),2,1633000.0,Thời trang Nam,Shopee,Nam,COD,2.0,A,3,Trả nhiều sản phẩm
+ORD-001464,Giao sai mẫu mã hoặc màu sắc,1,531000.0,Thời trang Nữ,Mobile App,Nam,COD,1.0,B,1,"Trả nhanh, giá trị thấp"
+ORD-001472,"Hư hỏng, móp méo trong quá trình vận chuyển",1,2153000.0,Điện tử & Phụ kiện,TikTok Shop,Bắc,COD,2.0,C,2,"Điện tử giá trị cao bị lỗi, hư hỏng"
+ORD-001480,Thiếu phụ kiện hoặc quà tặng kèm,1,347000.0,Mỹ phẩm & Chăm sóc da,Shopee,Nam,Thẻ tín dụng,2.0,B,1,"Trả nhanh, giá trị thấp"
+ORD-001481,"Hư hỏng, móp méo trong quá trình vận chuyển",1,1642000.0,Mẹ & Bé,Mobile App,Nam,MoMo,2.0,C,1,"Trả nhanh, giá trị thấp"
+ORD-001484,Sản phẩm không giống mô tả,1,3594000.0,Điện tử & Phụ kiện,Shopee,Bắc,COD,2.0,A,2,"Điện tử giá trị cao bị lỗi, hư hỏng"
+ORD-001492,Đổi ý không còn nhu cầu sử dụng,1,351000.0,Mỹ phẩm & Chăm sóc da,TikTok Shop,Trung,MoMo,3.0,D,4,Trả muộn
+ORD-001496,Không vừa kích cỡ (size),2,1294000.0,Mỹ phẩm & Chăm sóc da,TikTok Shop,Bắc,COD,2.0,A,3,Trả nhiều sản phẩm
+ORD-001503,Đổi ý không còn nhu cầu sử dụng,1,100000.0,Mỹ phẩm & Chăm sóc da,TikTok Shop,Bắc,MoMo,6.0,D,4,Trả muộn
+ORD-001505,Sản phẩm không giống mô tả,1,1108000.0,Thể thao & Du lịch,Shopee,Trung,COD,5.0,A,4,Trả muộn
+ORD-001506,Không vừa kích cỡ (size),1,699000.0,Thời trang Nam,Mobile App,Nam,COD,7.0,A,4,Trả muộn
+ORD-001526,Sản phẩm bị lỗi kỹ thuật từ nhà sản xuất,1,578000.0,Mẹ & Bé,Shopee,Nam,VNPay,8.0,C,4,Trả muộn
+ORD-001530,Không vừa kích cỡ (size),3,427000.0,Thời trang Nam,TikTok Shop,Bắc,COD,3.0,A,3,Trả nhiều sản phẩm
+ORD-001555,Sản phẩm không giống mô tả,1,622000.0,Thời trang Nam,TikTok Shop,Trung,COD,3.0,A,4,Trả muộn
+ORD-001564,Sản phẩm không giống mô tả,1,411000.0,Thực phẩm & Đồ uống,Website,Bắc,VNPay,4.0,A,4,Trả muộn
+ORD-001565,Không vừa kích cỡ (size),1,302000.0,Thời trang Nữ,Mobile App,Bắc,MoMo,2.0,A,1,"Trả nhanh, giá trị thấp"
+ORD-001566,"Hư hỏng, móp méo trong quá trình vận chuyển",3,597000.0,Mỹ phẩm & Chăm sóc da,Mobile App,Nam,COD,3.0,C,3,Trả nhiều sản phẩm
+ORD-001567,Sản phẩm bị lỗi kỹ thuật từ nhà sản xuất,2,2596000.0,Thể thao & Du lịch,Shopee,Nam,MoMo,0.0,C,2,"Điện tử giá trị cao bị lỗi, hư hỏng"
+ORD-001575,Đổi ý không còn nhu cầu sử dụng,1,134000.0,Điện tử & Phụ kiện,TikTok Shop,Bắc,Chuyển khoản,3.0,D,4,Trả muộn
+ORD-001578,Giao sai mẫu mã hoặc màu sắc,1,4102000.0,Điện tử & Phụ kiện,TikTok Shop,Bắc,ZaloPay,1.0,B,2,"Điện tử giá trị cao bị lỗi, hư hỏng"
+ORD-001590,Không vừa kích cỡ (size),2,1313000.0,Thời trang Nam,Shopee,Trung,COD,1.0,A,3,Trả nhiều sản phẩm
+ORD-001594,"Hư hỏng, móp méo trong quá trình vận chuyển",1,1329000.0,Nhà cửa & Đời sống,TikTok Shop,Nam,COD,2.0,C,1,"Trả nhanh, giá trị thấp"
+ORD-001598,Giao sai mẫu mã hoặc màu sắc,3,1035000.0,Thời trang Nữ,TikTok Shop,Nam,COD,0.0,B,3,Trả nhiều sản phẩm
+ORD-001603,Giao sai mẫu mã hoặc màu sắc,1,247000.0,Mỹ phẩm & Chăm sóc da,Shopee,Nam,COD,1.0,B,1,"Trả nhanh, giá trị thấp"
+ORD-001604,Đổi ý không còn nhu cầu sử dụng,1,1935000.0,Nhà cửa & Đời sống,TikTok Shop,Nam,Chuyển khoản,0.0,D,1,"Trả nhanh, giá trị thấp"
+ORD-001607,"Hư hỏng, móp méo trong quá trình vận chuyển",1,647000.0,Thời trang Nam,Website,Nam,MoMo,0.0,C,1,"Trả nhanh, giá trị thấp"
+ORD-001609,Sản phẩm không giống mô tả,3,2808000.0,Mẹ & Bé,Mobile App,Trung,Thẻ tín dụng,0.0,A,3,Trả nhiều sản phẩm
+ORD-001614,Không vừa kích cỡ (size),2,344000.0,Thời trang Nam,Shopee,Nam,COD,2.0,A,3,Trả nhiều sản phẩm
+ORD-001618,Không vừa kích cỡ (size),1,212000.0,Thực phẩm & Đồ uống,TikTok Shop,Nam,COD,1.0,A,1,"Trả nhanh, giá trị thấp"
+ORD-001625,Sản phẩm không giống mô tả,1,4201000.0,Điện tử & Phụ kiện,Facebook,Bắc,COD,0.0,A,2,"Điện tử giá trị cao bị lỗi, hư hỏng"
+ORD-001632,"Hư hỏng, móp méo trong quá trình vận chuyển",1,52000.0,Thực phẩm & Đồ uống,Shopee,Nam,COD,0.0,C,1,"Trả nhanh, giá trị thấp"
+ORD-001642,Sản phẩm bị lỗi kỹ thuật từ nhà sản xuất,1,1050000.0,Mẹ & Bé,Shopee,Trung,COD,1.0,C,1,"Trả nhanh, giá trị thấp"
+ORD-001643,Sản phẩm không giống mô tả,1,698000.0,Thời trang Nam,Shopee,Bắc,COD,2.0,A,1,"Trả nhanh, giá trị thấp"
+ORD-001645,"Hư hỏng, móp méo trong quá trình vận chuyển",3,1130000.0,Mẹ & Bé,TikTok Shop,Nam,Chuyển khoản,2.0,C,3,Trả nhiều sản phẩm
+ORD-001647,Không vừa kích cỡ (size),1,846000.0,Thời trang Nam,Shopee,Nam,MoMo,6.0,A,4,Trả muộn
+ORD-001649,Sản phẩm bị lỗi kỹ thuật từ nhà sản xuất,1,40000.0,Thực phẩm & Đồ uống,Shopee,Nam,COD,1.0,C,1,"Trả nhanh, giá trị thấp"
+ORD-001651,Giao sai mẫu mã hoặc màu sắc,1,1482000.0,Thể thao & Du lịch,Website,Nam,ZaloPay,2.0,B,1,"Trả nhanh, giá trị thấp"
+ORD-001665,Không vừa kích cỡ (size),1,1043000.0,Thể thao & Du lịch,Facebook,Trung,COD,3.0,A,4,Trả muộn
+ORD-001675,Không vừa kích cỡ (size),1,165500.0,Thời trang Nam,Shopee,Trung,ZaloPay,4.0,A,4,Trả muộn
+ORD-001677,Thiếu phụ kiện hoặc quà tặng kèm,2,861500.0,Thực phẩm & Đồ uống,Shopee,Bắc,COD,0.0,B,3,Trả nhiều sản phẩm
+ORD-001679,Sản phẩm không giống mô tả,3,829000.0,Mẹ & Bé,TikTok Shop,Nam,COD,3.0,A,3,Trả nhiều sản phẩm
+ORD-001685,Sản phẩm bị lỗi kỹ thuật từ nhà sản xuất,1,1869000.0,Nhà cửa & Đời sống,TikTok Shop,Bắc,Thẻ tín dụng,4.0,C,4,Trả muộn
+ORD-001690,Sản phẩm bị lỗi kỹ thuật từ nhà sản xuất,1,428000.0,Thời trang Nam,TikTok Shop,Nam,Chuyển khoản,0.0,C,1,"Trả nhanh, giá trị thấp"
+ORD-001695,Giao sai mẫu mã hoặc màu sắc,1,368000.0,Thời trang Nam,Mobile App,Bắc,COD,1.0,B,1,"Trả nhanh, giá trị thấp"
+ORD-001705,Thiếu phụ kiện hoặc quà tặng kèm,1,780000.0,Thời trang Nữ,Website,Nam,Chuyển khoản,2.0,B,1,"Trả nhanh, giá trị thấp"
+ORD-001708,"Hư hỏng, móp méo trong quá trình vận chuyển",1,3402000.0,Điện tử & Phụ kiện,Shopee,Bắc,VNPay,3.0,C,2,"Điện tử giá trị cao bị lỗi, hư hỏng"
+ORD-001713,Không vừa kích cỡ (size),1,376000.0,Thời trang Nam,Shopee,Nam,COD,1.0,A,1,"Trả nhanh, giá trị thấp"
+ORD-001718,Không vừa kích cỡ (size),2,1362000.0,Thời trang Nam,Shopee,Nam,COD,1.0,A,3,Trả nhiều sản phẩm
+ORD-001725,Sản phẩm không giống mô tả,1,856666.6666666666,Thời trang Nam,TikTok Shop,Trung,MoMo,2.0,A,1,"Trả nhanh, giá trị thấp"
+ORD-001733,Không vừa kích cỡ (size),1,745000.0,Thể thao & Du lịch,TikTok Shop,Bắc,COD,0.0,A,1,"Trả nhanh, giá trị thấp"
+ORD-001734,Sản phẩm bị lỗi kỹ thuật từ nhà sản xuất,1,457000.0,Mỹ phẩm & Chăm sóc da,Shopee,Bắc,Chuyển khoản,0.0,C,1,"Trả nhanh, giá trị thấp"
+ORD-001746,Không vừa kích cỡ (size),1,776000.0,Thể thao & Du lịch,Shopee,Bắc,Chuyển khoản,3.0,A,4,Trả muộn
+ORD-001747,Đổi ý không còn nhu cầu sử dụng,1,268000.0,Thực phẩm & Đồ uống,TikTok Shop,Nam,VNPay,0.0,D,1,"Trả nhanh, giá trị thấp"
+ORD-001749,Đổi ý không còn nhu cầu sử dụng,1,682000.0,Thể thao & Du lịch,TikTok Shop,Bắc,MoMo,1.0,D,1,"Trả nhanh, giá trị thấp"
+ORD-001761,Sản phẩm không giống mô tả,1,511000.0,Thực phẩm & Đồ uống,Shopee,Nam,COD,1.0,A,1,"Trả nhanh, giá trị thấp"
+ORD-001763,Không vừa kích cỡ (size),1,611000.0,Thời trang Nam,Mobile App,Trung,COD,3.0,A,4,Trả muộn
+ORD-001766,Sản phẩm không giống mô tả,2,1100000.0,Thời trang Nữ,TikTok Shop,Bắc,MoMo,2.0,A,3,Trả nhiều sản phẩm
+ORD-001770,"Hư hỏng, móp méo trong quá trình vận chuyển",1,3442000.0,Điện tử & Phụ kiện,TikTok Shop,Nam,Chuyển khoản,0.0,C,2,"Điện tử giá trị cao bị lỗi, hư hỏng"
+ORD-001771,Đổi ý không còn nhu cầu sử dụng,1,134000.0,Thời trang Nam,Facebook,Nam,MoMo,5.0,D,4,Trả muộn
+ORD-001776,Thiếu phụ kiện hoặc quà tặng kèm,1,99000.0,Mỹ phẩm & Chăm sóc da,Mobile App,Bắc,VNPay,0.0,B,1,"Trả nhanh, giá trị thấp"
+ORD-001788,Đổi ý không còn nhu cầu sử dụng,1,904000.0,Mẹ & Bé,TikTok Shop,Bắc,VNPay,1.0,D,1,"Trả nhanh, giá trị thấp"
+ORD-001790,Đổi ý không còn nhu cầu sử dụng,1,471000.0,Thời trang Nữ,Shopee,Trung,MoMo,1.0,D,1,"Trả nhanh, giá trị thấp"
+ORD-001793,Giao sai mẫu mã hoặc màu sắc,1,532000.0,Thực phẩm & Đồ uống,TikTok Shop,Nam,ZaloPay,1.0,B,1,"Trả nhanh, giá trị thấp"
+ORD-001800,Sản phẩm bị lỗi kỹ thuật từ nhà sản xuất,2,3393000.0,Nhà cửa & Đời sống,Shopee,Nam,COD,0.0,C,2,"Điện tử giá trị cao bị lỗi, hư hỏng"
+ORD-001802,"Hư hỏng, móp méo trong quá trình vận chuyển",1,1967666.6666666667,Nhà cửa & Đời sống,Shopee,Bắc,COD,1.0,C,2,"Điện tử giá trị cao bị lỗi, hư hỏng"
+ORD-001809,Sản phẩm không giống mô tả,1,541000.0,Thời trang Nữ,Shopee,Nam,COD,5.0,A,4,Trả muộn
+ORD-001813,Sản phẩm không giống mô tả,1,591000.0,Thời trang Nữ,Shopee,Bắc,Chuyển khoản,1.0,A,1,"Trả nhanh, giá trị thấp"
+ORD-001823,Giao sai mẫu mã hoặc màu sắc,2,629000.0,Mẹ & Bé,Shopee,Trung,COD,0.0,B,3,Trả nhiều sản phẩm
+ORD-001824,Sản phẩm không giống mô tả,1,131000.0,Mẹ & Bé,Shopee,Bắc,VNPay,0.0,A,1,"Trả nhanh, giá trị thấp"
+ORD-001830,Sản phẩm không giống mô tả,2,973000.0,Mẹ & Bé,TikTok Shop,Trung,MoMo,4.0,A,3,Trả nhiều sản phẩm
+ORD-001833,Sản phẩm bị lỗi kỹ thuật từ nhà sản xuất,1,714000.0,Thời trang Nữ,TikTok Shop,Nam,VNPay,3.0,C,4,Trả muộn
+ORD-001836,Không vừa kích cỡ (size),1,404000.0,Thời trang Nữ,Shopee,Bắc,MoMo,1.0,A,1,"Trả nhanh, giá trị thấp"
+ORD-001838,Sản phẩm bị lỗi kỹ thuật từ nhà sản xuất,2,906000.0,Thực phẩm & Đồ uống,Website,Bắc,COD,5.0,C,4,Trả muộn
+ORD-001857,Sản phẩm bị lỗi kỹ thuật từ nhà sản xuất,1,664500.0,Thời trang Nam,Shopee,Nam,COD,2.0,C,1,"Trả nhanh, giá trị thấp"
+ORD-001865,Không vừa kích cỡ (size),1,323000.0,Thời trang Nam,TikTok Shop,Trung,COD,6.0,A,4,Trả muộn
+ORD-001872,Không vừa kích cỡ (size),1,316000.0,Thời trang Nữ,Mobile App,Nam,Chuyển khoản,2.0,A,1,"Trả nhanh, giá trị thấp"
+ORD-001887,Đổi ý không còn nhu cầu sử dụng,1,415000.0,Mỹ phẩm & Chăm sóc da,Mobile App,Nam,Chuyển khoản,1.0,D,1,"Trả nhanh, giá trị thấp"
+ORD-001889,Đổi ý không còn nhu cầu sử dụng,1,645000.0,Thời trang Nam,TikTok Shop,Bắc,MoMo,1.0,D,1,"Trả nhanh, giá trị thấp"
+ORD-001890,Giao sai mẫu mã hoặc màu sắc,1,449000.0,Thực phẩm & Đồ uống,Website,Bắc,COD,2.0,B,1,"Trả nhanh, giá trị thấp"
+ORD-001891,Sản phẩm bị lỗi kỹ thuật từ nhà sản xuất,1,613000.0,Thực phẩm & Đồ uống,Shopee,Nam,MoMo,2.0,C,1,"Trả nhanh, giá trị thấp"
+ORD-001893,Đổi ý không còn nhu cầu sử dụng,1,559500.0,Thực phẩm & Đồ uống,Shopee,Bắc,COD,3.0,D,4,Trả muộn
+ORD-001902,"Hư hỏng, móp méo trong quá trình vận chuyển",1,677000.0,Thời trang Nam,TikTok Shop,Trung,COD,1.0,C,1,"Trả nhanh, giá trị thấp"
+ORD-001911,Thiếu phụ kiện hoặc quà tặng kèm,1,309000.0,Mỹ phẩm & Chăm sóc da,Website,Nam,COD,0.0,B,1,"Trả nhanh, giá trị thấp"
+ORD-001913,Không vừa kích cỡ (size),1,414000.0,Thời trang Nữ,Facebook,Trung,COD,0.0,A,1,"Trả nhanh, giá trị thấp"
+ORD-001915,Không vừa kích cỡ (size),1,651000.0,Mỹ phẩm & Chăm sóc da,Website,Bắc,COD,2.0,A,1,"Trả nhanh, giá trị thấp"
+ORD-001919,"Hư hỏng, móp méo trong quá trình vận chuyển",1,270000.0,Thời trang Nữ,TikTok Shop,Trung,MoMo,0.0,C,1,"Trả nhanh, giá trị thấp"
+ORD-001922,Sản phẩm bị lỗi kỹ thuật từ nhà sản xuất,1,107500.0,Mẹ & Bé,Shopee,Nam,COD,1.0,C,1,"Trả nhanh, giá trị thấp"
+ORD-001929,Không vừa kích cỡ (size),1,441000.0,Thời trang Nam,TikTok Shop,Trung,MoMo,0.0,A,1,"Trả nhanh, giá trị thấp"
+ORD-001938,Thiếu phụ kiện hoặc quà tặng kèm,1,159000.0,Nhà cửa & Đời sống,Facebook,Nam,Chuyển khoản,2.0,B,1,"Trả nhanh, giá trị thấp"
+ORD-001941,"Hư hỏng, móp méo trong quá trình vận chuyển",1,3780000.0,Điện tử & Phụ kiện,Shopee,Bắc,COD,2.0,C,2,"Điện tử giá trị cao bị lỗi, hư hỏng"
+ORD-001959,Sản phẩm bị lỗi kỹ thuật từ nhà sản xuất,1,676000.0,Nhà cửa & Đời sống,Shopee,Nam,COD,4.0,C,4,Trả muộn
+ORD-001966,Sản phẩm bị lỗi kỹ thuật từ nhà sản xuất,1,2785000.0,Điện tử & Phụ kiện,TikTok Shop,Nam,COD,2.0,C,2,"Điện tử giá trị cao bị lỗi, hư hỏng"
+ORD-001973,Không vừa kích cỡ (size),1,836000.0,Thời trang Nam,Mobile App,Nam,Chuyển khoản,1.0,A,1,"Trả nhanh, giá trị thấp"
+ORD-001979,Sản phẩm không giống mô tả,3,2110000.0,Mỹ phẩm & Chăm sóc da,Mobile App,Nam,Chuyển khoản,1.0,A,3,Trả nhiều sản phẩm
+ORD-001980,Đổi ý không còn nhu cầu sử dụng,1,498666.6666666667,Mỹ phẩm & Chăm sóc da,Facebook,Bắc,COD,1.0,D,1,"Trả nhanh, giá trị thấp"
+ORD-001983,"Hư hỏng, móp méo trong quá trình vận chuyển",1,1313000.0,Mỹ phẩm & Chăm sóc da,TikTok Shop,Nam,COD,1.0,C,1,"Trả nhanh, giá trị thấp"
+ORD-001984,Đổi ý không còn nhu cầu sử dụng,1,251000.0,Mẹ & Bé,TikTok Shop,Bắc,MoMo,8.0,D,4,Trả muộn
+ORD-001985,"Hư hỏng, móp méo trong quá trình vận chuyển",1,2791000.0,Điện tử & Phụ kiện,Mobile App,Nam,COD,6.0,C,4,Trả muộn
+ORD-001986,Sản phẩm bị lỗi kỹ thuật từ nhà sản xuất,1,1521000.0,Điện tử & Phụ kiện,Website,Nam,COD,1.0,C,1,"Trả nhanh, giá trị thấp"

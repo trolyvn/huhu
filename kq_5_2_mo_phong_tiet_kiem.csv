@@ -1,0 +1,433 @@
+﻿nhom,vung,nganh,tinh,e,so_ca,R_vnd,tiet_kiem_vnd,ca_tranh_duoc,canh_bao_mau_nho
+A,,,,0.1,145,122302917,12230292,14.5,False
+A,,,,0.2,145,122302917,24460583,29.0,False
+A,,,,0.3,145,122302917,36690875,43.5,False
+B,,,,0.1,72,74810167,7481017,7.2,False
+B,,,,0.2,72,74810167,14962033,14.4,False
+B,,,,0.3,72,74810167,22443050,21.6,False
+C,,,,0.1,122,171615583,17161558,12.2,False
+C,,,,0.2,122,171615583,34323117,24.4,False
+C,,,,0.3,122,171615583,51484675,36.6,False
+D,,,,0.1,70,46334250,4633425,7.0,False
+D,,,,0.2,70,46334250,9266850,14.0,False
+D,,,,0.3,70,46334250,13900275,21.0,False
+A,Bắc,,,0.1,49,43047000,4304700,4.9,False
+A,Bắc,,,0.2,49,43047000,8609400,9.8,False
+A,Bắc,,,0.3,49,43047000,12914100,14.7,False
+B,Bắc,,,0.1,27,30201167,3020117,2.7,False
+B,Bắc,,,0.2,27,30201167,6040233,5.4,False
+B,Bắc,,,0.3,27,30201167,9060350,8.1,False
+C,Bắc,,,0.1,51,76175917,7617592,5.1,False
+C,Bắc,,,0.2,51,76175917,15235183,10.2,False
+C,Bắc,,,0.3,51,76175917,22852775,15.3,False
+D,Bắc,,,0.1,37,20423167,2042317,3.7,False
+D,Bắc,,,0.2,37,20423167,4084633,7.4,False
+D,Bắc,,,0.3,37,20423167,6126950,11.1,False
+A,Nam,,,0.1,62,54285583,5428558,6.2,False
+A,Nam,,,0.2,62,54285583,10857117,12.4,False
+A,Nam,,,0.3,62,54285583,16285675,18.6,False
+B,Nam,,,0.1,30,25852000,2585200,3.0,False
+B,Nam,,,0.2,30,25852000,5170400,6.0,False
+B,Nam,,,0.3,30,25852000,7755600,9.0,False
+C,Nam,,,0.1,52,73035667,7303567,5.2,False
+C,Nam,,,0.2,52,73035667,14607133,10.4,False
+C,Nam,,,0.3,52,73035667,21910700,15.6,False
+D,Nam,,,0.1,24,20678333,2067833,2.4,False
+D,Nam,,,0.2,24,20678333,4135667,4.8,False
+D,Nam,,,0.3,24,20678333,6203500,7.2,False
+A,Trung,,,0.1,34,24970333,2497033,3.4,False
+A,Trung,,,0.2,34,24970333,4994067,6.8,False
+A,Trung,,,0.3,34,24970333,7491100,10.2,False
+B,Trung,,,0.1,15,18757000,1875700,1.5,False
+B,Trung,,,0.2,15,18757000,3751400,3.0,False
+B,Trung,,,0.3,15,18757000,5627100,4.5,False
+C,Trung,,,0.1,19,22404000,2240400,1.9,False
+C,Trung,,,0.2,19,22404000,4480800,3.8,False
+C,Trung,,,0.3,19,22404000,6721200,5.7,False
+D,Trung,,,0.1,9,5232750,523275,0.9,True
+D,Trung,,,0.2,9,5232750,1046550,1.8,True
+D,Trung,,,0.3,9,5232750,1569825,2.7,True
+A,,Mẹ & Bé,,0.1,18,17179000,1717900,1.8,False
+A,,Mẹ & Bé,,0.2,18,17179000,3435800,3.6,False
+A,,Mẹ & Bé,,0.3,18,17179000,5153700,5.4,False
+B,,Mẹ & Bé,,0.1,7,9722500,972250,0.7,True
+B,,Mẹ & Bé,,0.2,7,9722500,1944500,1.4,True
+B,,Mẹ & Bé,,0.3,7,9722500,2916750,2.1,True
+C,,Mẹ & Bé,,0.1,12,13995167,1399517,1.2,False
+C,,Mẹ & Bé,,0.2,12,13995167,2799033,2.4,False
+C,,Mẹ & Bé,,0.3,12,13995167,4198550,3.6,False
+D,,Mẹ & Bé,,0.1,7,6115000,611500,0.7,True
+D,,Mẹ & Bé,,0.2,7,6115000,1223000,1.4,True
+D,,Mẹ & Bé,,0.3,7,6115000,1834500,2.1,True
+A,,Mỹ phẩm & Chăm sóc da,,0.1,25,25608250,2560825,2.5,False
+A,,Mỹ phẩm & Chăm sóc da,,0.2,25,25608250,5121650,5.0,False
+A,,Mỹ phẩm & Chăm sóc da,,0.3,25,25608250,7682475,7.5,False
+B,,Mỹ phẩm & Chăm sóc da,,0.1,19,13468000,1346800,1.9,False
+B,,Mỹ phẩm & Chăm sóc da,,0.2,19,13468000,2693600,3.8,False
+B,,Mỹ phẩm & Chăm sóc da,,0.3,19,13468000,4040400,5.7,False
+C,,Mỹ phẩm & Chăm sóc da,,0.1,14,16003667,1600367,1.4,False
+C,,Mỹ phẩm & Chăm sóc da,,0.2,14,16003667,3200733,2.8,False
+C,,Mỹ phẩm & Chăm sóc da,,0.3,14,16003667,4801100,4.2,False
+D,,Mỹ phẩm & Chăm sóc da,,0.1,15,8015750,801575,1.5,False
+D,,Mỹ phẩm & Chăm sóc da,,0.2,15,8015750,1603150,3.0,False
+D,,Mỹ phẩm & Chăm sóc da,,0.3,15,8015750,2404725,4.5,False
+A,,Nhà cửa & Đời sống,,0.1,6,5402333,540233,0.6,True
+A,,Nhà cửa & Đời sống,,0.2,6,5402333,1080467,1.2,True
+A,,Nhà cửa & Đời sống,,0.3,6,5402333,1620700,1.8,True
+B,,Nhà cửa & Đời sống,,0.1,5,5071333,507133,0.5,True
+B,,Nhà cửa & Đời sống,,0.2,5,5071333,1014267,1.0,True
+B,,Nhà cửa & Đời sống,,0.3,5,5071333,1521400,1.5,True
+C,,Nhà cửa & Đời sống,,0.1,29,43800500,4380050,2.9,False
+C,,Nhà cửa & Đời sống,,0.2,29,43800500,8760100,5.8,False
+C,,Nhà cửa & Đời sống,,0.3,29,43800500,13140150,8.7,False
+D,,Nhà cửa & Đời sống,,0.1,3,3867000,386700,0.3,True
+D,,Nhà cửa & Đời sống,,0.2,3,3867000,773400,0.6,True
+D,,Nhà cửa & Đời sống,,0.3,3,3867000,1160100,0.9,True
+A,,Thể thao & Du lịch,,0.1,12,15634000,1563400,1.2,False
+A,,Thể thao & Du lịch,,0.2,12,15634000,3126800,2.4,False
+A,,Thể thao & Du lịch,,0.3,12,15634000,4690200,3.6,False
+B,,Thể thao & Du lịch,,0.1,8,11439000,1143900,0.8,True
+B,,Thể thao & Du lịch,,0.2,8,11439000,2287800,1.6,True
+B,,Thể thao & Du lịch,,0.3,8,11439000,3431700,2.4,True
+C,,Thể thao & Du lịch,,0.1,9,16226000,1622600,0.9,True
+C,,Thể thao & Du lịch,,0.2,9,16226000,3245200,1.8,True
+C,,Thể thao & Du lịch,,0.3,9,16226000,4867800,2.7,True
+D,,Thể thao & Du lịch,,0.1,10,10509333,1050933,1.0,False
+D,,Thể thao & Du lịch,,0.2,10,10509333,2101867,2.0,False
+D,,Thể thao & Du lịch,,0.3,10,10509333,3152800,3.0,False
+A,,Thời trang Nam,,0.1,36,24664667,2466467,3.6,False
+A,,Thời trang Nam,,0.2,36,24664667,4932933,7.2,False
+A,,Thời trang Nam,,0.3,36,24664667,7399400,10.8,False
+B,,Thời trang Nam,,0.1,6,1977500,197750,0.6,True
+B,,Thời trang Nam,,0.2,6,1977500,395500,1.2,True
+B,,Thời trang Nam,,0.3,6,1977500,593250,1.8,True
+C,,Thời trang Nam,,0.1,11,6948667,694867,1.1,False
+C,,Thời trang Nam,,0.2,11,6948667,1389733,2.2,False
+C,,Thời trang Nam,,0.3,11,6948667,2084600,3.3,False
+D,,Thời trang Nam,,0.1,13,7996000,799600,1.3,False
+D,,Thời trang Nam,,0.2,13,7996000,1599200,2.6,False
+D,,Thời trang Nam,,0.3,13,7996000,2398800,3.9,False
+A,,Thời trang Nữ,,0.1,33,18276000,1827600,3.3,False
+A,,Thời trang Nữ,,0.2,33,18276000,3655200,6.6,False
+A,,Thời trang Nữ,,0.3,33,18276000,5482800,9.9,False
+B,,Thời trang Nữ,,0.1,10,5792000,579200,1.0,False
+B,,Thời trang Nữ,,0.2,10,5792000,1158400,2.0,False
+B,,Thời trang Nữ,,0.3,10,5792000,1737600,3.0,False
+C,,Thời trang Nữ,,0.1,7,3866250,386625,0.7,True
+C,,Thời trang Nữ,,0.2,7,3866250,773250,1.4,True
+C,,Thời trang Nữ,,0.3,7,3866250,1159875,2.1,True
+D,,Thời trang Nữ,,0.1,10,4693333,469333,1.0,False
+D,,Thời trang Nữ,,0.2,10,4693333,938667,2.0,False
+D,,Thời trang Nữ,,0.3,10,4693333,1408000,3.0,False
+A,,Thực phẩm & Đồ uống,,0.1,11,5014000,501400,1.1,False
+A,,Thực phẩm & Đồ uống,,0.2,11,5014000,1002800,2.2,False
+A,,Thực phẩm & Đồ uống,,0.3,11,5014000,1504200,3.3,False
+B,,Thực phẩm & Đồ uống,,0.1,9,4423500,442350,0.9,True
+B,,Thực phẩm & Đồ uống,,0.2,9,4423500,884700,1.8,True
+B,,Thực phẩm & Đồ uống,,0.3,9,4423500,1327050,2.7,True
+C,,Thực phẩm & Đồ uống,,0.1,17,6666000,666600,1.7,False
+C,,Thực phẩm & Đồ uống,,0.2,17,6666000,1333200,3.4,False
+C,,Thực phẩm & Đồ uống,,0.3,17,6666000,1999800,5.1,False
+D,,Thực phẩm & Đồ uống,,0.1,10,3102833,310283,1.0,False
+D,,Thực phẩm & Đồ uống,,0.2,10,3102833,620567,2.0,False
+D,,Thực phẩm & Đồ uống,,0.3,10,3102833,930850,3.0,False
+A,,Điện tử & Phụ kiện,,0.1,4,10524667,1052467,0.4,True
+A,,Điện tử & Phụ kiện,,0.2,4,10524667,2104933,0.8,True
+A,,Điện tử & Phụ kiện,,0.3,4,10524667,3157400,1.2,True
+B,,Điện tử & Phụ kiện,,0.1,8,22916333,2291633,0.8,True
+B,,Điện tử & Phụ kiện,,0.2,8,22916333,4583267,1.6,True
+B,,Điện tử & Phụ kiện,,0.3,8,22916333,6874900,2.4,True
+C,,Điện tử & Phụ kiện,,0.1,23,64109333,6410933,2.3,False
+C,,Điện tử & Phụ kiện,,0.2,23,64109333,12821867,4.6,False
+C,,Điện tử & Phụ kiện,,0.3,23,64109333,19232800,6.9,False
+D,,Điện tử & Phụ kiện,,0.1,2,2035000,203500,0.2,True
+D,,Điện tử & Phụ kiện,,0.2,2,2035000,407000,0.4,True
+D,,Điện tử & Phụ kiện,,0.3,2,2035000,610500,0.6,True
+A,Bắc,Mẹ & Bé,,0.1,4,2903000,290300,0.4,True
+A,Bắc,Mẹ & Bé,,0.2,4,2903000,580600,0.8,True
+A,Bắc,Mẹ & Bé,,0.3,4,2903000,870900,1.2,True
+B,Bắc,Mẹ & Bé,,0.1,2,4258500,425850,0.2,True
+B,Bắc,Mẹ & Bé,,0.2,2,4258500,851700,0.4,True
+B,Bắc,Mẹ & Bé,,0.3,2,4258500,1277550,0.6,True
+C,Bắc,Mẹ & Bé,,0.1,1,5064000,506400,0.1,True
+C,Bắc,Mẹ & Bé,,0.2,1,5064000,1012800,0.2,True
+C,Bắc,Mẹ & Bé,,0.3,1,5064000,1519200,0.3,True
+D,Bắc,Mẹ & Bé,,0.1,5,3980000,398000,0.5,True
+D,Bắc,Mẹ & Bé,,0.2,5,3980000,796000,1.0,True
+D,Bắc,Mẹ & Bé,,0.3,5,3980000,1194000,1.5,True
+A,Bắc,Mỹ phẩm & Chăm sóc da,,0.1,7,5174000,517400,0.7,True
+A,Bắc,Mỹ phẩm & Chăm sóc da,,0.2,7,5174000,1034800,1.4,True
+A,Bắc,Mỹ phẩm & Chăm sóc da,,0.3,7,5174000,1552200,2.1,True
+B,Bắc,Mỹ phẩm & Chăm sóc da,,0.1,6,3905000,390500,0.6,True
+B,Bắc,Mỹ phẩm & Chăm sóc da,,0.2,6,3905000,781000,1.2,True
+B,Bắc,Mỹ phẩm & Chăm sóc da,,0.3,6,3905000,1171500,1.8,True
+C,Bắc,Mỹ phẩm & Chăm sóc da,,0.1,6,4196000,419600,0.6,True
+C,Bắc,Mỹ phẩm & Chăm sóc da,,0.2,6,4196000,839200,1.2,True
+C,Bắc,Mỹ phẩm & Chăm sóc da,,0.3,6,4196000,1258800,1.8,True
+D,Bắc,Mỹ phẩm & Chăm sóc da,,0.1,7,2792000,279200,0.7,True
+D,Bắc,Mỹ phẩm & Chăm sóc da,,0.2,7,2792000,558400,1.4,True
+D,Bắc,Mỹ phẩm & Chăm sóc da,,0.3,7,2792000,837600,2.1,True
+A,Bắc,Nhà cửa & Đời sống,,0.1,2,2850000,285000,0.2,True
+A,Bắc,Nhà cửa & Đời sống,,0.2,2,2850000,570000,0.4,True
+A,Bắc,Nhà cửa & Đời sống,,0.3,2,2850000,855000,0.6,True
+B,Bắc,Nhà cửa & Đời sống,,0.1,1,1922333,192233,0.1,True
+B,Bắc,Nhà cửa & Đời sống,,0.2,1,1922333,384467,0.2,True
+B,Bắc,Nhà cửa & Đời sống,,0.3,1,1922333,576700,0.3,True
+C,Bắc,Nhà cửa & Đời sống,,0.1,13,20354667,2035467,1.3,False
+C,Bắc,Nhà cửa & Đời sống,,0.2,13,20354667,4070933,2.6,False
+C,Bắc,Nhà cửa & Đời sống,,0.3,13,20354667,6106400,3.9,False
+D,Bắc,Nhà cửa & Đời sống,,0.1,1,1150000,115000,0.1,True
+D,Bắc,Nhà cửa & Đời sống,,0.2,1,1150000,230000,0.2,True
+D,Bắc,Nhà cửa & Đời sống,,0.3,1,1150000,345000,0.3,True
+A,Bắc,Thể thao & Du lịch,,0.1,5,6325000,632500,0.5,True
+A,Bắc,Thể thao & Du lịch,,0.2,5,6325000,1265000,1.0,True
+A,Bắc,Thể thao & Du lịch,,0.3,5,6325000,1897500,1.5,True
+B,Bắc,Thể thao & Du lịch,,0.1,2,2075000,207500,0.2,True
+B,Bắc,Thể thao & Du lịch,,0.2,2,2075000,415000,0.4,True
+B,Bắc,Thể thao & Du lịch,,0.3,2,2075000,622500,0.6,True
+C,Bắc,Thể thao & Du lịch,,0.1,6,11863000,1186300,0.6,True
+C,Bắc,Thể thao & Du lịch,,0.2,6,11863000,2372600,1.2,True
+C,Bắc,Thể thao & Du lịch,,0.3,6,11863000,3558900,1.8,True
+D,Bắc,Thể thao & Du lịch,,0.1,6,5060333,506033,0.6,True
+D,Bắc,Thể thao & Du lịch,,0.2,6,5060333,1012067,1.2,True
+D,Bắc,Thể thao & Du lịch,,0.3,6,5060333,1518100,1.8,True
+A,Bắc,Thời trang Nam,,0.1,11,7235000,723500,1.1,False
+A,Bắc,Thời trang Nam,,0.2,11,7235000,1447000,2.2,False
+A,Bắc,Thời trang Nam,,0.3,11,7235000,2170500,3.3,False
+B,Bắc,Thời trang Nam,,0.1,5,1635500,163550,0.5,True
+B,Bắc,Thời trang Nam,,0.2,5,1635500,327100,1.0,True
+B,Bắc,Thời trang Nam,,0.3,5,1635500,490650,1.5,True
+C,Bắc,Thời trang Nam,,0.1,2,1153000,115300,0.2,True
+C,Bắc,Thời trang Nam,,0.2,2,1153000,230600,0.4,True
+C,Bắc,Thời trang Nam,,0.3,2,1153000,345900,0.6,True
+D,Bắc,Thời trang Nam,,0.1,5,3151000,315100,0.5,True
+D,Bắc,Thời trang Nam,,0.2,5,3151000,630200,1.0,True
+D,Bắc,Thời trang Nam,,0.3,5,3151000,945300,1.5,True
+A,Bắc,Thời trang Nữ,,0.1,12,7367000,736700,1.2,False
+A,Bắc,Thời trang Nữ,,0.2,12,7367000,1473400,2.4,False
+A,Bắc,Thời trang Nữ,,0.3,12,7367000,2210100,3.6,False
+B,Bắc,Thời trang Nữ,,0.1,0,0,0,0.0,True
+B,Bắc,Thời trang Nữ,,0.2,0,0,0,0.0,True
+B,Bắc,Thời trang Nữ,,0.3,0,0,0,0.0,True
+C,Bắc,Thời trang Nữ,,0.1,5,2882250,288225,0.5,True
+C,Bắc,Thời trang Nữ,,0.2,5,2882250,576450,1.0,True
+C,Bắc,Thời trang Nữ,,0.3,5,2882250,864675,1.5,True
+D,Bắc,Thời trang Nữ,,0.1,5,1881000,188100,0.5,True
+D,Bắc,Thời trang Nữ,,0.2,5,1881000,376200,1.0,True
+D,Bắc,Thời trang Nữ,,0.3,5,1881000,564300,1.5,True
+A,Bắc,Thực phẩm & Đồ uống,,0.1,6,3398000,339800,0.6,True
+A,Bắc,Thực phẩm & Đồ uống,,0.2,6,3398000,679600,1.2,True
+A,Bắc,Thực phẩm & Đồ uống,,0.3,6,3398000,1019400,1.8,True
+B,Bắc,Thực phẩm & Đồ uống,,0.1,7,3457500,345750,0.7,True
+B,Bắc,Thực phẩm & Đồ uống,,0.2,7,3457500,691500,1.4,True
+B,Bắc,Thực phẩm & Đồ uống,,0.3,7,3457500,1037250,2.1,True
+C,Bắc,Thực phẩm & Đồ uống,,0.1,7,2954667,295467,0.7,True
+C,Bắc,Thực phẩm & Đồ uống,,0.2,7,2954667,590933,1.4,True
+C,Bắc,Thực phẩm & Đồ uống,,0.3,7,2954667,886400,2.1,True
+D,Bắc,Thực phẩm & Đồ uống,,0.1,7,2274833,227483,0.7,True
+D,Bắc,Thực phẩm & Đồ uống,,0.2,7,2274833,454967,1.4,True
+D,Bắc,Thực phẩm & Đồ uống,,0.3,7,2274833,682450,2.1,True
+A,Bắc,Điện tử & Phụ kiện,,0.1,2,7795000,779500,0.2,True
+A,Bắc,Điện tử & Phụ kiện,,0.2,2,7795000,1559000,0.4,True
+A,Bắc,Điện tử & Phụ kiện,,0.3,2,7795000,2338500,0.6,True
+B,Bắc,Điện tử & Phụ kiện,,0.1,4,12947333,1294733,0.4,True
+B,Bắc,Điện tử & Phụ kiện,,0.2,4,12947333,2589467,0.8,True
+B,Bắc,Điện tử & Phụ kiện,,0.3,4,12947333,3884200,1.2,True
+C,Bắc,Điện tử & Phụ kiện,,0.1,11,27708333,2770833,1.1,False
+C,Bắc,Điện tử & Phụ kiện,,0.2,11,27708333,5541667,2.2,False
+C,Bắc,Điện tử & Phụ kiện,,0.3,11,27708333,8312500,3.3,False
+D,Bắc,Điện tử & Phụ kiện,,0.1,1,134000,13400,0.1,True
+D,Bắc,Điện tử & Phụ kiện,,0.2,1,134000,26800,0.2,True
+D,Bắc,Điện tử & Phụ kiện,,0.3,1,134000,40200,0.3,True
+A,Nam,Mẹ & Bé,,0.1,11,9160000,916000,1.1,False
+A,Nam,Mẹ & Bé,,0.2,11,9160000,1832000,2.2,False
+A,Nam,Mẹ & Bé,,0.3,11,9160000,2748000,3.3,False
+B,Nam,Mẹ & Bé,,0.1,2,2132000,213200,0.2,True
+B,Nam,Mẹ & Bé,,0.2,2,2132000,426400,0.4,True
+B,Nam,Mẹ & Bé,,0.3,2,2132000,639600,0.6,True
+C,Nam,Mẹ & Bé,,0.1,8,7293167,729317,0.8,True
+C,Nam,Mẹ & Bé,,0.2,8,7293167,1458633,1.6,True
+C,Nam,Mẹ & Bé,,0.3,8,7293167,2187950,2.4,True
+D,Nam,Mẹ & Bé,,0.1,1,1122000,112200,0.1,True
+D,Nam,Mẹ & Bé,,0.2,1,1122000,224400,0.2,True
+D,Nam,Mẹ & Bé,,0.3,1,1122000,336600,0.3,True
+A,Nam,Mỹ phẩm & Chăm sóc da,,0.1,12,17288250,1728825,1.2,False
+A,Nam,Mỹ phẩm & Chăm sóc da,,0.2,12,17288250,3457650,2.4,False
+A,Nam,Mỹ phẩm & Chăm sóc da,,0.3,12,17288250,5186475,3.6,False
+B,Nam,Mỹ phẩm & Chăm sóc da,,0.1,9,4719000,471900,0.9,True
+B,Nam,Mỹ phẩm & Chăm sóc da,,0.2,9,4719000,943800,1.8,True
+B,Nam,Mỹ phẩm & Chăm sóc da,,0.3,9,4719000,1415700,2.7,True
+C,Nam,Mỹ phẩm & Chăm sóc da,,0.1,6,5322667,532267,0.6,True
+C,Nam,Mỹ phẩm & Chăm sóc da,,0.2,6,5322667,1064533,1.2,True
+C,Nam,Mỹ phẩm & Chăm sóc da,,0.3,6,5322667,1596800,1.8,True
+D,Nam,Mỹ phẩm & Chăm sóc da,,0.1,5,3489000,348900,0.5,True
+D,Nam,Mỹ phẩm & Chăm sóc da,,0.2,5,3489000,697800,1.0,True
+D,Nam,Mỹ phẩm & Chăm sóc da,,0.3,5,3489000,1046700,1.5,True
+A,Nam,Nhà cửa & Đời sống,,0.1,4,2552333,255233,0.4,True
+A,Nam,Nhà cửa & Đời sống,,0.2,4,2552333,510467,0.8,True
+A,Nam,Nhà cửa & Đời sống,,0.3,4,2552333,765700,1.2,True
+B,Nam,Nhà cửa & Đời sống,,0.1,3,1350000,135000,0.3,True
+B,Nam,Nhà cửa & Đời sống,,0.2,3,1350000,270000,0.6,True
+B,Nam,Nhà cửa & Đời sống,,0.3,3,1350000,405000,0.9,True
+C,Nam,Nhà cửa & Đời sống,,0.1,11,16672333,1667233,1.1,False
+C,Nam,Nhà cửa & Đời sống,,0.2,11,16672333,3334467,2.2,False
+C,Nam,Nhà cửa & Đời sống,,0.3,11,16672333,5001700,3.3,False
+D,Nam,Nhà cửa & Đời sống,,0.1,2,2717000,271700,0.2,True
+D,Nam,Nhà cửa & Đời sống,,0.2,2,2717000,543400,0.4,True
+D,Nam,Nhà cửa & Đời sống,,0.3,2,2717000,815100,0.6,True
+A,Nam,Thể thao & Du lịch,,0.1,4,5111000,511100,0.4,True
+A,Nam,Thể thao & Du lịch,,0.2,4,5111000,1022200,0.8,True
+A,Nam,Thể thao & Du lịch,,0.3,4,5111000,1533300,1.2,True
+B,Nam,Thể thao & Du lịch,,0.1,4,5173000,517300,0.4,True
+B,Nam,Thể thao & Du lịch,,0.2,4,5173000,1034600,0.8,True
+B,Nam,Thể thao & Du lịch,,0.3,4,5173000,1551900,1.2,True
+C,Nam,Thể thao & Du lịch,,0.1,2,3799000,379900,0.2,True
+C,Nam,Thể thao & Du lịch,,0.2,2,3799000,759800,0.4,True
+C,Nam,Thể thao & Du lịch,,0.3,2,3799000,1139700,0.6,True
+D,Nam,Thể thao & Du lịch,,0.1,4,5449000,544900,0.4,True
+D,Nam,Thể thao & Du lịch,,0.2,4,5449000,1089800,0.8,True
+D,Nam,Thể thao & Du lịch,,0.3,4,5449000,1634700,1.2,True
+A,Nam,Thời trang Nam,,0.1,14,11130000,1113000,1.4,False
+A,Nam,Thời trang Nam,,0.2,14,11130000,2226000,2.8,False
+A,Nam,Thời trang Nam,,0.3,14,11130000,3339000,4.2,False
+B,Nam,Thời trang Nam,,0.1,1,342000,34200,0.1,True
+B,Nam,Thời trang Nam,,0.2,1,342000,68400,0.2,True
+B,Nam,Thời trang Nam,,0.3,1,342000,102600,0.3,True
+C,Nam,Thời trang Nam,,0.1,6,3030500,303050,0.6,True
+C,Nam,Thời trang Nam,,0.2,6,3030500,606100,1.2,True
+C,Nam,Thời trang Nam,,0.3,6,3030500,909150,1.8,True
+D,Nam,Thời trang Nam,,0.1,6,4145000,414500,0.6,True
+D,Nam,Thời trang Nam,,0.2,6,4145000,829000,1.2,True
+D,Nam,Thời trang Nam,,0.3,6,4145000,1243500,1.8,True
+A,Nam,Thời trang Nữ,,0.1,12,5772000,577200,1.2,False
+A,Nam,Thời trang Nữ,,0.2,12,5772000,1154400,2.4,False
+A,Nam,Thời trang Nữ,,0.3,12,5772000,1731600,3.6,False
+B,Nam,Thời trang Nữ,,0.1,7,4267000,426700,0.7,True
+B,Nam,Thời trang Nữ,,0.2,7,4267000,853400,1.4,True
+B,Nam,Thời trang Nữ,,0.3,7,4267000,1280100,2.1,True
+C,Nam,Thời trang Nữ,,0.1,1,714000,71400,0.1,True
+C,Nam,Thời trang Nữ,,0.2,1,714000,142800,0.2,True
+C,Nam,Thời trang Nữ,,0.3,1,714000,214200,0.3,True
+D,Nam,Thời trang Nữ,,0.1,3,1534333,153433,0.3,True
+D,Nam,Thời trang Nữ,,0.2,3,1534333,306867,0.6,True
+D,Nam,Thời trang Nữ,,0.3,3,1534333,460300,0.9,True
+A,Nam,Thực phẩm & Đồ uống,,0.1,4,1443000,144300,0.4,True
+A,Nam,Thực phẩm & Đồ uống,,0.2,4,1443000,288600,0.8,True
+A,Nam,Thực phẩm & Đồ uống,,0.3,4,1443000,432900,1.2,True
+B,Nam,Thực phẩm & Đồ uống,,0.1,2,966000,96600,0.2,True
+B,Nam,Thực phẩm & Đồ uống,,0.2,2,966000,193200,0.4,True
+B,Nam,Thực phẩm & Đồ uống,,0.3,2,966000,289800,0.6,True
+C,Nam,Thực phẩm & Đồ uống,,0.1,7,2171000,217100,0.7,True
+C,Nam,Thực phẩm & Đồ uống,,0.2,7,2171000,434200,1.4,True
+C,Nam,Thực phẩm & Đồ uống,,0.3,7,2171000,651300,2.1,True
+D,Nam,Thực phẩm & Đồ uống,,0.1,2,321000,32100,0.2,True
+D,Nam,Thực phẩm & Đồ uống,,0.2,2,321000,64200,0.4,True
+D,Nam,Thực phẩm & Đồ uống,,0.3,2,321000,96300,0.6,True
+A,Nam,Điện tử & Phụ kiện,,0.1,1,1829000,182900,0.1,True
+A,Nam,Điện tử & Phụ kiện,,0.2,1,1829000,365800,0.2,True
+A,Nam,Điện tử & Phụ kiện,,0.3,1,1829000,548700,0.3,True
+B,Nam,Điện tử & Phụ kiện,,0.1,2,6903000,690300,0.2,True
+B,Nam,Điện tử & Phụ kiện,,0.2,2,6903000,1380600,0.4,True
+B,Nam,Điện tử & Phụ kiện,,0.3,2,6903000,2070900,0.6,True
+C,Nam,Điện tử & Phụ kiện,,0.1,11,34033000,3403300,1.1,False
+C,Nam,Điện tử & Phụ kiện,,0.2,11,34033000,6806600,2.2,False
+C,Nam,Điện tử & Phụ kiện,,0.3,11,34033000,10209900,3.3,False
+D,Nam,Điện tử & Phụ kiện,,0.1,1,1901000,190100,0.1,True
+D,Nam,Điện tử & Phụ kiện,,0.2,1,1901000,380200,0.2,True
+D,Nam,Điện tử & Phụ kiện,,0.3,1,1901000,570300,0.3,True
+A,Trung,Mẹ & Bé,,0.1,3,5116000,511600,0.3,True
+A,Trung,Mẹ & Bé,,0.2,3,5116000,1023200,0.6,True
+A,Trung,Mẹ & Bé,,0.3,3,5116000,1534800,0.9,True
+B,Trung,Mẹ & Bé,,0.1,3,3332000,333200,0.3,True
+B,Trung,Mẹ & Bé,,0.2,3,3332000,666400,0.6,True
+B,Trung,Mẹ & Bé,,0.3,3,3332000,999600,0.9,True
+C,Trung,Mẹ & Bé,,0.1,3,1638000,163800,0.3,True
+C,Trung,Mẹ & Bé,,0.2,3,1638000,327600,0.6,True
+C,Trung,Mẹ & Bé,,0.3,3,1638000,491400,0.9,True
+D,Trung,Mẹ & Bé,,0.1,1,1013000,101300,0.1,True
+D,Trung,Mẹ & Bé,,0.2,1,1013000,202600,0.2,True
+D,Trung,Mẹ & Bé,,0.3,1,1013000,303900,0.3,True
+A,Trung,Mỹ phẩm & Chăm sóc da,,0.1,6,3146000,314600,0.6,True
+A,Trung,Mỹ phẩm & Chăm sóc da,,0.2,6,3146000,629200,1.2,True
+A,Trung,Mỹ phẩm & Chăm sóc da,,0.3,6,3146000,943800,1.8,True
+B,Trung,Mỹ phẩm & Chăm sóc da,,0.1,4,4844000,484400,0.4,True
+B,Trung,Mỹ phẩm & Chăm sóc da,,0.2,4,4844000,968800,0.8,True
+B,Trung,Mỹ phẩm & Chăm sóc da,,0.3,4,4844000,1453200,1.2,True
+C,Trung,Mỹ phẩm & Chăm sóc da,,0.1,2,6485000,648500,0.2,True
+C,Trung,Mỹ phẩm & Chăm sóc da,,0.2,2,6485000,1297000,0.4,True
+C,Trung,Mỹ phẩm & Chăm sóc da,,0.3,2,6485000,1945500,0.6,True
+D,Trung,Mỹ phẩm & Chăm sóc da,,0.1,3,1734750,173475,0.3,True
+D,Trung,Mỹ phẩm & Chăm sóc da,,0.2,3,1734750,346950,0.6,True
+D,Trung,Mỹ phẩm & Chăm sóc da,,0.3,3,1734750,520425,0.9,True
+A,Trung,Nhà cửa & Đời sống,,0.1,0,0,0,0.0,True
+A,Trung,Nhà cửa & Đời sống,,0.2,0,0,0,0.0,True
+A,Trung,Nhà cửa & Đời sống,,0.3,0,0,0,0.0,True
+B,Trung,Nhà cửa & Đời sống,,0.1,1,1799000,179900,0.1,True
+B,Trung,Nhà cửa & Đời sống,,0.2,1,1799000,359800,0.2,True
+B,Trung,Nhà cửa & Đời sống,,0.3,1,1799000,539700,0.3,True
+C,Trung,Nhà cửa & Đời sống,,0.1,5,6773500,677350,0.5,True
+C,Trung,Nhà cửa & Đời sống,,0.2,5,6773500,1354700,1.0,True
+C,Trung,Nhà cửa & Đời sống,,0.3,5,6773500,2032050,1.5,True
+D,Trung,Nhà cửa & Đời sống,,0.1,0,0,0,0.0,True
+D,Trung,Nhà cửa & Đời sống,,0.2,0,0,0,0.0,True
+D,Trung,Nhà cửa & Đời sống,,0.3,0,0,0,0.0,True
+A,Trung,Thể thao & Du lịch,,0.1,3,4198000,419800,0.3,True
+A,Trung,Thể thao & Du lịch,,0.2,3,4198000,839600,0.6,True
+A,Trung,Thể thao & Du lịch,,0.3,3,4198000,1259400,0.9,True
+B,Trung,Thể thao & Du lịch,,0.1,2,4191000,419100,0.2,True
+B,Trung,Thể thao & Du lịch,,0.2,2,4191000,838200,0.4,True
+B,Trung,Thể thao & Du lịch,,0.3,2,4191000,1257300,0.6,True
+C,Trung,Thể thao & Du lịch,,0.1,1,564000,56400,0.1,True
+C,Trung,Thể thao & Du lịch,,0.2,1,564000,112800,0.2,True
+C,Trung,Thể thao & Du lịch,,0.3,1,564000,169200,0.3,True
+D,Trung,Thể thao & Du lịch,,0.1,0,0,0,0.0,True
+D,Trung,Thể thao & Du lịch,,0.2,0,0,0,0.0,True
+D,Trung,Thể thao & Du lịch,,0.3,0,0,0,0.0,True
+A,Trung,Thời trang Nam,,0.1,11,6299667,629967,1.1,False
+A,Trung,Thời trang Nam,,0.2,11,6299667,1259933,2.2,False
+A,Trung,Thời trang Nam,,0.3,11,6299667,1889900,3.3,False
+B,Trung,Thời trang Nam,,0.1,0,0,0,0.0,True
+B,Trung,Thời trang Nam,,0.2,0,0,0,0.0,True
+B,Trung,Thời trang Nam,,0.3,0,0,0,0.0,True
+C,Trung,Thời trang Nam,,0.1,3,2765167,276517,0.3,True
+C,Trung,Thời trang Nam,,0.2,3,2765167,553033,0.6,True
+C,Trung,Thời trang Nam,,0.3,3,2765167,829550,0.9,True
+D,Trung,Thời trang Nam,,0.1,2,700000,70000,0.2,True
+D,Trung,Thời trang Nam,,0.2,2,700000,140000,0.4,True
+D,Trung,Thời trang Nam,,0.3,2,700000,210000,0.6,True
+A,Trung,Thời trang Nữ,,0.1,9,5137000,513700,0.9,True
+A,Trung,Thời trang Nữ,,0.2,9,5137000,1027400,1.8,True
+A,Trung,Thời trang Nữ,,0.3,9,5137000,1541100,2.7,True
+B,Trung,Thời trang Nữ,,0.1,3,1525000,152500,0.3,True
+B,Trung,Thời trang Nữ,,0.2,3,1525000,305000,0.6,True
+B,Trung,Thời trang Nữ,,0.3,3,1525000,457500,0.9,True
+C,Trung,Thời trang Nữ,,0.1,1,270000,27000,0.1,True
+C,Trung,Thời trang Nữ,,0.2,1,270000,54000,0.2,True
+C,Trung,Thời trang Nữ,,0.3,1,270000,81000,0.3,True
+D,Trung,Thời trang Nữ,,0.1,2,1278000,127800,0.2,True
+D,Trung,Thời trang Nữ,,0.2,2,1278000,255600,0.4,True
+D,Trung,Thời trang Nữ,,0.3,2,1278000,383400,0.6,True
+A,Trung,Thực phẩm & Đồ uống,,0.1,1,173000,17300,0.1,True
+A,Trung,Thực phẩm & Đồ uống,,0.2,1,173000,34600,0.2,True
+A,Trung,Thực phẩm & Đồ uống,,0.3,1,173000,51900,0.3,True
+B,Trung,Thực phẩm & Đồ uống,,0.1,0,0,0,0.0,True
+B,Trung,Thực phẩm & Đồ uống,,0.2,0,0,0,0.0,True
+B,Trung,Thực phẩm & Đồ uống,,0.3,0,0,0,0.0,True
+C,Trung,Thực phẩm & Đồ uống,,0.1,3,1540333,154033,0.3,True
+C,Trung,Thực phẩm & Đồ uống,,0.2,3,1540333,308067,0.6,True
+C,Trung,Thực phẩm & Đồ uống,,0.3,3,1540333,462100,0.9,True
+D,Trung,Thực phẩm & Đồ uống,,0.1,1,507000,50700,0.1,True
+D,Trung,Thực phẩm & Đồ uống,,0.2,1,507000,101400,0.2,True
+D,Trung,Thực phẩm & Đồ uống,,0.3,1,507000,152100,0.3,True
+A,Trung,Điện tử & Phụ kiện,,0.1,1,900667,90067,0.1,True
+A,Trung,Điện tử & Phụ kiện,,0.2,1,900667,180133,0.2,True
+A,Trung,Điện tử & Phụ kiện,,0.3,1,900667,270200,0.3,True
+B,Trung,Điện tử & Phụ kiện,,0.1,2,3066000,306600,0.2,True
+B,Trung,Điện tử & Phụ kiện,,0.2,2,3066000,613200,0.4,True
+B,Trung,Điện tử & Phụ kiện,,0.3,2,3066000,919800,0.6,True
+C,Trung,Điện tử & Phụ kiện,,0.1,1,2368000,236800,0.1,True
+C,Trung,Điện tử & Phụ kiện,,0.2,1,2368000,473600,0.2,True
+C,Trung,Điện tử & Phụ kiện,,0.3,1,2368000,710400,0.3,True
+D,Trung,Điện tử & Phụ kiện,,0.1,0,0,0,0.0,True
+D,Trung,Điện tử & Phụ kiện,,0.2,0,0,0,0.0,True
+D,Trung,Điện tử & Phụ kiện,,0.3,0,0,0,0.0,True

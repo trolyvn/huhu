@@ -1,0 +1,130 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "meta",
+    "tong_quan",
+    "phan_tich",
+    "ho_so_cum",
+    "giai_phap",
+    "mo_phong_1",
+    "mo_phong_2",
+    "uu_tien"
+  ],
+  "properties": {
+    "meta": {
+      "type": "object",
+      "required": [
+        "don_vi_tien",
+        "luu_y"
+      ]
+    },
+    "tong_quan": {
+      "type": "object",
+      "required": [
+        "so_don_giao",
+        "so_ca_tra",
+        "ty_le_tra_pct",
+        "tien_hoan_vnd"
+      ],
+      "additionalProperties": {
+        "type": "number",
+        "minimum": 0
+      }
+    },
+    "phan_tich": {
+      "type": "object",
+      "required": [
+        "ty_le_tra",
+        "nguyen_nhan_theo_nganh"
+      ]
+    },
+    "ho_so_cum": {
+      "type": "array",
+      "minItems": 1
+    },
+    "giai_phap": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "nganh",
+          "nhom",
+          "loai",
+          "tien_hoan_vnd",
+          "giai_phap",
+          "kpi"
+        ],
+        "properties": {
+          "nhom": {
+            "enum": [
+              "A",
+              "B",
+              "C",
+              "D"
+            ]
+          },
+          "loai": {
+            "enum": [
+              "Chính",
+              "Phụ",
+              "Luật COD"
+            ]
+          },
+          "tien_hoan_vnd": {
+            "type": "integer",
+            "minimum": 0
+          }
+        }
+      }
+    },
+    "mo_phong_1": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "nhom",
+          "e",
+          "R_vnd",
+          "tiet_kiem_vnd",
+          "canh_bao_mau_nho"
+        ],
+        "properties": {
+          "e": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "tiet_kiem_vnd": {
+            "type": "integer",
+            "minimum": 0
+          }
+        }
+      }
+    },
+    "mo_phong_2": {
+      "type": "object",
+      "required": [
+        "tham_so",
+        "u_hoa_von",
+        "kich_ban"
+      ]
+    },
+    "uu_tien": {
+      "type": "array",
+      "minItems": 3,
+      "items": {
+        "type": "object",
+        "required": [
+          "thu_tu",
+          "viec",
+          "loi_ich_uoc_tinh_vnd",
+          "gia_dinh"
+        ]
+      }
+    }
+  }
+}
