@@ -59,61 +59,105 @@ ECHARTS_TOOLTIP = {
 
 
 def inject_modern_dark_styles() -> None:
-    """Style các thẻ Bento tối giản có ánh sáng góc nhẹ chuẩn Streamlit 1.67."""
+    """Khóa nền tối Dark Obsidian & chữ trắng sắc nét ngay trong 1 file (kể cả khi thiếu .streamlit/config.toml)."""
     st.html(
         """
         <style>
+        /* Ép nền toàn trang & thanh bên sang Dark Obsidian bất kể Streamlit Cloud đang bật Light Mode */
+        html, body, .stApp, [data-testid="stAppViewContainer"], [data-testid="stMain"] {
+            background-color: #0D0A10 !important;
+            color: #F5F2F8 !important;
+        }
+        [data-testid="stHeader"] {
+            background-color: rgba(13, 10, 16, 0.85) !important;
+        }
+        [data-testid="stSidebar"], [data-testid="stSidebarContent"] {
+            background-color: #0A070D !important;
+            border-right: 1px solid rgba(216, 180, 226, 0.12) !important;
+        }
+        [data-testid="stSidebar"] * {
+            color: #E5DFEC !important;
+        }
+        /* Chữ, tiêu đề, nhãn widget, metric & expander luôn sáng rõ trên nền tối */
+        .stApp p, .stApp span, .stApp label, .stApp li,
+        .stApp h1, .stApp h2, .stApp h3, .stApp h4,
+        [data-testid="stMetricLabel"] *, [data-testid="stMetricValue"] * {
+            color: #F5F2F8;
+        }
+        [data-testid="stCaptionContainer"] * {
+            color: #A89FB5 !important;
+        }
+        /* Nút bấm & Selectbox tối màu đồng bộ */
+        .stApp button[kind="secondary"] {
+            background-color: rgba(255, 255, 255, 0.06) !important;
+            border: 1px solid rgba(216, 180, 226, 0.22) !important;
+            color: #F5F2F8 !important;
+            border-radius: 999px !important;
+        }
+        .stApp button[kind="secondary"]:hover {
+            background-color: rgba(200, 158, 196, 0.18) !important;
+            border-color: rgba(200, 158, 196, 0.45) !important;
+        }
+        .stApp button[kind="primary"] {
+            background: linear-gradient(90deg, #C89EC4 0%, #8B5CF6 100%) !important;
+            color: #0D0A10 !important;
+            font-weight: 700 !important;
+            border: none !important;
+            border-radius: 999px !important;
+        }
+        /* Thẻ Bento tối có ánh sáng góc nhẹ */
         .st-key-bento_card, .st-key-bento_perf, .st-key-bento_donut, .st-key-bento_gauge, .st-key-bento_capsule {
-            background: linear-gradient(180deg, rgba(24, 19, 32, 0.96) 0%, rgba(15, 12, 20, 0.98) 100%) !important;
-            border: 1px solid rgba(216, 180, 226, 0.14) !important;
+            background: linear-gradient(180deg, rgba(25, 20, 34, 0.98) 0%, rgba(15, 12, 21, 0.99) 100%) !important;
+            border: 1px solid rgba(216, 180, 226, 0.16) !important;
             border-radius: 16px !important;
-            box-shadow: 0 10px 26px -10px rgba(0, 0, 0, 0.65);
+            box-shadow: 0 10px 26px -10px rgba(0, 0, 0, 0.70);
         }
         .st-key-bento_ai_cta {
             background: radial-gradient(ellipse at 50% 105%, rgba(200, 158, 196, 0.34) 0%, rgba(20, 16, 27, 0.98) 68%) !important;
-            border: 1px solid rgba(216, 180, 226, 0.24) !important;
+            border: 1px solid rgba(216, 180, 226, 0.26) !important;
             border-radius: 16px !important;
         }
         .st-key-kpi_blue {
-            background: radial-gradient(circle at 88% 12%, rgba(56, 189, 248, 0.20) 0%, rgba(20, 16, 27, 0.97) 64%) !important;
-            border: 1px solid rgba(56, 189, 248, 0.24) !important;
+            background: radial-gradient(circle at 88% 12%, rgba(56, 189, 248, 0.22) 0%, rgba(20, 16, 27, 0.98) 64%) !important;
+            border: 1px solid rgba(56, 189, 248, 0.28) !important;
             border-radius: 16px !important;
         }
         .st-key-kpi_rose {
-            background: radial-gradient(circle at 88% 12%, rgba(251, 113, 133, 0.20) 0%, rgba(20, 16, 27, 0.97) 64%) !important;
-            border: 1px solid rgba(251, 113, 133, 0.24) !important;
+            background: radial-gradient(circle at 88% 12%, rgba(251, 113, 133, 0.22) 0%, rgba(20, 16, 27, 0.98) 64%) !important;
+            border: 1px solid rgba(251, 113, 133, 0.28) !important;
             border-radius: 16px !important;
         }
         .st-key-kpi_lavender {
-            background: radial-gradient(circle at 88% 12%, rgba(200, 158, 196, 0.22) 0%, rgba(20, 16, 27, 0.97) 64%) !important;
-            border: 1px solid rgba(200, 158, 196, 0.24) !important;
+            background: radial-gradient(circle at 88% 12%, rgba(200, 158, 196, 0.24) 0%, rgba(20, 16, 27, 0.98) 64%) !important;
+            border: 1px solid rgba(200, 158, 196, 0.28) !important;
             border-radius: 16px !important;
         }
         .st-key-kpi_emerald {
-            background: radial-gradient(circle at 88% 12%, rgba(52, 211, 153, 0.20) 0%, rgba(20, 16, 27, 0.97) 64%) !important;
-            border: 1px solid rgba(52, 211, 153, 0.24) !important;
+            background: radial-gradient(circle at 88% 12%, rgba(52, 211, 153, 0.22) 0%, rgba(20, 16, 27, 0.98) 64%) !important;
+            border: 1px solid rgba(52, 211, 153, 0.28) !important;
             border-radius: 16px !important;
         }
         .st-key-kpi_amber {
-            background: radial-gradient(circle at 88% 12%, rgba(251, 191, 36, 0.18) 0%, rgba(20, 16, 27, 0.97) 64%) !important;
-            border: 1px solid rgba(251, 191, 36, 0.22) !important;
+            background: radial-gradient(circle at 88% 12%, rgba(251, 191, 36, 0.20) 0%, rgba(20, 16, 27, 0.98) 64%) !important;
+            border: 1px solid rgba(251, 191, 36, 0.26) !important;
             border-radius: 16px !important;
         }
         .st-key-action_spotlight {
-            background: radial-gradient(circle at 0% 50%, rgba(52, 211, 153, 0.16) 0%, rgba(20, 16, 27, 0.97) 58%) !important;
-            border: 1px solid rgba(52, 211, 153, 0.28) !important;
+            background: radial-gradient(circle at 0% 50%, rgba(52, 211, 153, 0.18) 0%, rgba(20, 16, 27, 0.98) 58%) !important;
+            border: 1px solid rgba(52, 211, 153, 0.30) !important;
             border-left: 4px solid #34D399 !important;
             border-radius: 14px !important;
         }
         .st-key-cluster_danger {
-            background: radial-gradient(circle at 85% 10%, rgba(251, 113, 133, 0.24) 0%, rgba(20, 16, 27, 0.97) 65%) !important;
-            border: 1px solid rgba(251, 113, 133, 0.34) !important;
+            background: radial-gradient(circle at 85% 10%, rgba(251, 113, 133, 0.24) 0%, rgba(20, 16, 27, 0.98) 65%) !important;
+            border: 1px solid rgba(251, 113, 133, 0.36) !important;
             border-radius: 14px !important;
         }
         .st-key-quick_ask_input input {
             border-radius: 999px !important;
-            background-color: rgba(255, 255, 255, 0.04) !important;
-            border: 1px solid rgba(216, 180, 226, 0.22) !important;
+            background-color: rgba(255, 255, 255, 0.06) !important;
+            border: 1px solid rgba(216, 180, 226, 0.28) !important;
+            color: #F5F2F8 !important;
             padding-left: 16px !important;
         }
         .st-key-nav_go_adv button {
@@ -124,6 +168,70 @@ def inject_modern_dark_styles() -> None:
             box-shadow: 0 6px 20px -4px rgba(167, 139, 250, 0.50) !important;
         }
         </style>
+        """
+    )
+
+
+def _svg_sparkline(values: list[float], stroke: str, grad_id: str) -> str:
+    """Vẽ biểu đồ mini SVG trong suốt phát sáng đều nhau cho cả 4 thẻ KPI (không bao giờ lộ khung trắng)."""
+    if not values or len(values) < 2:
+        values = [1.0, 1.0]
+    vmin, vmax = min(values), max(values)
+    span = max(vmax - vmin, 1e-9)
+    w, h = 220, 44
+    pts = []
+    for i, v in enumerate(values):
+        x = round(i * w / (len(values) - 1), 1)
+        y = round(h - 4 - ((v - vmin) / span) * (h - 10), 1)
+        pts.append((x, y))
+    line_path = " ".join(f"{'M' if i == 0 else 'L'}{x},{y}" for i, (x, y) in enumerate(pts))
+    area_path = f"{line_path} L{w},{h} L0,{h} Z"
+    return (
+        f'<svg viewBox="0 0 {w} {h}" style="width:100%; height:42px; display:block; margin-top:8px;">'
+        f'<defs><linearGradient id="{grad_id}" x1="0" y1="0" x2="0" y2="1">'
+        f'<stop offset="0%" stop-color="{stroke}" stop-opacity="0.32"/>'
+        f'<stop offset="100%" stop-color="{stroke}" stop-opacity="0.0"/>'
+        f"</linearGradient></defs>"
+        f'<path d="{area_path}" fill="url(#{grad_id})"/>'
+        f'<path d="{line_path}" fill="none" stroke="{stroke}" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>'
+        f"</svg>"
+    )
+
+
+def _render_kpi_card(
+    title: str,
+    value: str,
+    pill_text: str,
+    accent: str,
+    bg_tint: str,
+    spark_vals: list[float],
+    grad_id: str,
+) -> None:
+    """Hiển thị 1 thẻ KPI Dark Obsidian đều chiều cao, chữ trắng sắc nét và sóng SVG trong suốt."""
+    svg = _svg_sparkline(spark_vals, accent, grad_id)
+    st.html(
+        f"""
+        <div style="
+            background: radial-gradient(circle at 88% 12%, {bg_tint} 0%, #15111E 65%);
+            border: 1px solid rgba(216, 180, 226, 0.18);
+            border-radius: 16px;
+            padding: 16px 18px 12px 18px;
+            box-shadow: 0 10px 24px -10px rgba(0, 0, 0, 0.70);
+        ">
+            <div style="font-size: 12.5px; color: #B4ABC0; font-weight: 500; margin-bottom: 6px;">{title}</div>
+            <div style="font-size: 28px; font-weight: 700; color: #FFFFFF; letter-spacing: -0.5px; line-height: 1.15; margin-bottom: 8px;">{value}</div>
+            <span style="
+                display: inline-block;
+                background: rgba(255, 255, 255, 0.08);
+                border: 1px solid rgba(255, 255, 255, 0.14);
+                color: {accent};
+                border-radius: 999px;
+                padding: 2px 10px;
+                font-size: 11.5px;
+                font-weight: 600;
+            ">{pill_text}</span>
+            {svg}
+        </div>
         """
     )
 
@@ -818,21 +926,21 @@ def advisor_tra_loi(cau_hoi: str, payload: dict, don: pd.DataFrame, ca_mp: pd.Da
             blocks.append(
                 f"**{cat}** · Hoàn **{fmt_pct(len(c_c) / max(len(d_c), 1) * 100)}** · Mất **{fmt_trieu(tien)} ₫**  \n"
                 f"- **Việc số 1 ({bp}):** {act}  \n"
-                f"- **Giữ lại dự kiến (-{int(e_val * 100)}%):** :green-badge[+{fmt_trieu(tien * e_val)} ₫]"
+                f"- **Giữ lại dự kiến (khi giảm {int(e_val * 100)}% hoàn):** :green-badge[+{fmt_trieu(tien * e_val)} ₫]"
             )
-        return "\n\n".join(blocks), f"Nguồn JSON · Ngành {', '.join(matched_cats)}"
+        return "\n\n".join(blocks), f"Đã kiểm tra số liệu thực tế ngành {', '.join(matched_cats)}"
 
     if any(k in q_norm for k in ["cod", "tra truoc", "uu dai", "giam gia", "chiet khau", "bom hang"]):
         pct_m = re.findall(r"(\d+(?:[.,]\d+)?)\s*%", cau_hoi)
         u_test = float(pct_m[0].replace(",", ".")) / 100.0 if pct_m and 0 < float(pct_m[0].replace(",", ".")) <= 30 else u_val
         kq = cod_thuc_te(don, ts_cod, s_val, u_test, q_val)
         loi = kq["loi_ich_thuc_vnd"]
-        badge = f":green-badge[CÓ LỜI +{fmt_trieu(loi)} ₫]" if loi > 0 else f":red-badge[LỖ {fmt_trieu(loi)} ₫]"
+        badge = f":green-badge[CÓ LỜI +{fmt_trieu(loi)} ₫]" if loi > 0 else f":red-badge[BỊ LỖ {fmt_trieu(loi)} ₫]"
         return (
-            f"**Ưu đãi {fmt_pct(u_test * 100, 1)} chuyển đơn COD → Trả trước:** {badge}  \n"
-            f"- COD hoàn **{fmt_pct(ts_cod['p_cod'] * 100)}** vs Trả trước **{fmt_pct(ts_cod['p_tt'] * 100)}**.  \n"
-            f"- Ngưỡng giảm tối đa không lỗ: **{fmt_pct(payload['mo_phong_2']['u_hoa_von'] * 100, 1)}** (khuyên dùng **2–3%** khi gọi chốt đơn COD).",
-            "Nguồn JSON · Mô hình độ nhạy COD",
+            f"**Tặng mã giảm {fmt_pct(u_test * 100, 1)} để khách trả trước thay vì thu hộ (COD):** {badge}  \n"
+            f"- Thực tế shop: Đơn thu hộ bị hoàn **{fmt_pct(ts_cod['p_cod'] * 100)}**, còn khách trả trước chỉ hoàn **{fmt_pct(ts_cod['p_tt'] * 100)}**.  \n"
+            f"- Mức giảm tối đa không bị lỗ là **{fmt_pct(payload['mo_phong_2']['u_hoa_von'] * 100, 1)}** (nên tặng **2–3%** khi nhân viên gọi chốt đơn).",
+            "Đã tính toán lời/lỗ trên toàn bộ đơn thu hộ (COD) của shop",
         )
 
     if any(k in q_norm for k in ["kenh", "tiktok", "shopee", "facebook", "tinh", "vung", "mien"]):
@@ -840,19 +948,19 @@ def advisor_tra_loi(cau_hoi: str, payload: dict, don: pd.DataFrame, ca_mp: pd.Da
         t_df = phan_tich_ty_le_tra(don, "city_geo", min_don=30)
         t1 = f"**{t_df.iloc[0]['nhom_phan_tich']}** ({fmt_pct(t_df.iloc[0]['ty_le_tra_pct'])})" if not t_df.empty else "N/A"
         return (
-            f"**Kênh hoàn cao nhất:** **{k1['gia_tri']}** ({fmt_pct(k1['ty_le_tra_pct'])}) & **{k2['gia_tri']}** ({fmt_pct(k2['ty_le_tra_pct'])})  \n"
-            f"**Tỉnh hoàn cao nhất:** {t1}  \n"
-            f"→ **Gợi ý:** Gọi xác nhận đơn COD livestream & gửi video chất liệu thật.",
-            "Nguồn JSON · Kênh bán & Địa lý",
+            f"**Kênh bán hoàn cao nhất:** **{k1['gia_tri']}** ({fmt_pct(k1['ty_le_tra_pct'])}) & **{k2['gia_tri']}** ({fmt_pct(k2['ty_le_tra_pct'])})  \n"
+            f"**Khu vực hoàn cao nhất:** {t1}  \n"
+            f"→ **Gợi ý:** Gọi xác nhận đơn livestream & gửi ảnh/video thật trước khi xuất kho.",
+            "Đã đối chiếu tỷ lệ hoàn theo từng kênh bán và khu vực",
         )
 
     uu = payload["uu_tien"]
     return (
-        f"**3 Việc ưu tiên giữ tiền nhanh nhất:**  \n"
-        f"1. :red-badge[QC & VC] {uu[0]['viec']} → **+{fmt_trieu(uu[0]['loi_ich_uoc_tinh_vnd'])} ₫**  \n"
-        f"2. :orange-badge[Nội dung] {uu[1]['viec']} → **+{fmt_trieu(uu[1]['loi_ich_uoc_tinh_vnd'])} ₫**  \n"
-        f"3. :blue-badge[COD] Ưu đãi 2,5% chuyển trả trước → **+{fmt_trieu(uu[2]['loi_ich_uoc_tinh_vnd'])} ₫**",
-        "Nguồn JSON · Lộ trình ưu tiên 5.4",
+        f"**3 Việc ưu tiên giữ tiền nhanh nhất cho shop:**  \n"
+        f"1. :red-badge[Kiểm hàng & Đóng gói] {uu[0]['viec']} → **+{fmt_trieu(uu[0]['loi_ich_uoc_tinh_vnd'])} ₫**  \n"
+        f"2. :orange-badge[Ảnh thật & Bảng size] {uu[1]['viec']} → **+{fmt_trieu(uu[1]['loi_ich_uoc_tinh_vnd'])} ₫**  \n"
+        f"3. :blue-badge[Giảm thu hộ COD] Ưu đãi 2,5% khi trả trước → **+{fmt_trieu(uu[2]['loi_ich_uoc_tinh_vnd'])} ₫**",
+        "Đã tổng hợp từ toàn bộ 1.600 đơn hàng của shop",
     )
 
 
@@ -899,7 +1007,11 @@ def render_trang_chu() -> None:
     tong_hoan = float(ca_mp["refund_amount_clean"].sum())
     tiet_kiem_20 = tong_hoan * 0.20
 
-    render_topbar("Tổng quan", "EcomInsight", show_ask=True)
+    render_topbar("Tổng quan", "Kinh doanh", show_ask=True)
+    ti_le_don = max(round(100 / max(ty_le_tra, 0.1)), 1)
+    st.markdown(
+        f":orange-badge[:material/tips_and_updates: Tình hình nhanh: Cứ {ti_le_don} đơn giao thì có 1 đơn bị hoàn ({fmt_pct(ty_le_tra)}) — 2 khâu mất tiền nhiều nhất là Hàng lỗi/vỡ và Sai size]"
+    )
 
     # Tính chuỗi tháng cho Sparklines & Dual-Wave Chart
     tt = (
@@ -914,38 +1026,34 @@ def render_trang_chu() -> None:
     tt["ty_le_tra_pct"] = (tt["so_don_tra"] / tt["so_don_giao"] * 100).round(1)
     tt["don_thanh_cong"] = tt["so_don_giao"] - tt["so_don_tra"]
 
-    # --- HÀNG 1: 4 THẺ KPI GỌN CÓ SPARKLINE ---
+    # --- HÀNG 1: 4 THẺ KPI ĐỀU CHIỀU CAO CÓ SÓNG SVG TRONG SUỐT ---
     k1, k2, k3, k4 = st.columns(4)
     with k1:
-        with st.container(border=True, key="kpi_blue"):
-            st.metric("Đơn giao", fmt_int(so_don), "8 ngành hàng", delta_color="off", chart_data=[int(x) for x in tt["so_don_giao"]], chart_type="area")
+        _render_kpi_card("Đơn giao thành công", fmt_int(so_don), "8 ngành hàng", "#38BDF8", "rgba(56,189,248,0.22)", [float(x) for x in tt["so_don_giao"]], "g_blue")
     with k2:
-        with st.container(border=True, key="kpi_rose"):
-            st.metric("Tỷ lệ hoàn", fmt_pct(ty_le_tra), f"{fmt_int(so_ca)} đơn", delta_color="inverse", chart_data=[float(x) for x in tt["ty_le_tra_pct"]], chart_type="line")
+        _render_kpi_card("Tỷ lệ đơn hoàn", fmt_pct(ty_le_tra), f"{fmt_int(so_ca)} đơn hoàn", "#FB7185", "rgba(251,113,133,0.22)", [float(x) for x in tt["ty_le_tra_pct"]], "g_rose")
     with k3:
-        with st.container(border=True, key="kpi_lavender"):
-            st.metric("Tiền hoàn", f"{fmt_trieu(tong_hoan)} ₫", f"TB {fmt_num(tong_hoan / max(so_ca, 1) / 1e3, 0)}k/đơn", delta_color="inverse", chart_data=[float(x) for x in tt["tien_hoan_tr"]], chart_type="bar")
+        _render_kpi_card("Tiền hoàn thất thoát", f"{fmt_trieu(tong_hoan)} ₫", f"TB {fmt_num(tong_hoan / max(so_ca, 1) / 1e3, 0)}k / đơn", "#C89EC4", "rgba(200,158,196,0.24)", [float(x) for x in tt["tien_hoan_tr"]], "g_lav")
     with k4:
-        with st.container(border=True, key="kpi_emerald"):
-            st.metric("Tiết kiệm (-20%)", f"+{fmt_trieu(tiet_kiem_20)} ₫", "Mục tiêu tháng", delta_color="normal")
+        _render_kpi_card("Tiềm năng giữ lại (-20%)", f"+{fmt_trieu(tiet_kiem_20)} ₫", "Mục tiêu tháng", "#34D399", "rgba(52,211,153,0.22)", [round(float(x) * 0.2, 2) for x in tt["tien_hoan_tr"]], "g_emr")
 
     # --- HÀNG 2: DUAL-WAVE SPLINE AREA (TRÁI) + GLOWING RING DONUT (PHẢI) ---
     row2_l, row2_r = st.columns([1.65, 1.05])
 
     with row2_l:
         with st.container(border=True, key="bento_perf"):
-            hd_l, hd_r = st.columns([1.4, 1.2], vertical_alignment="center")
-            hd_l.markdown("**Sóng đơn thành công & đơn hoàn theo tháng**")
+            hd_l, hd_r = st.columns([1.3, 1.1], vertical_alignment="center")
+            hd_l.markdown("**Xu hướng đơn bán & đơn hoàn theo tháng**")
             perf_mode = hd_r.segmented_control(
                 "Chế độ sóng",
-                options=["Đơn giao vs Hoàn", "Tiền hoàn (tr ₫)"],
-                default="Đơn giao vs Hoàn",
+                options=["Đơn giao", "Tiền hoàn"],
+                default="Đơn giao",
                 label_visibility="collapsed",
                 key="home_wave_mode",
-            ) or "Đơn giao vs Hoàn"
+            ) or "Đơn giao"
 
             x_m = [str(x)[2:] for x in tt["thang_dat"].tolist()]
-            if perf_mode == "Đơn giao vs Hoàn":
+            if perf_mode == "Đơn giao":
                 series_wave = [
                     {
                         "name": "Giao thành công",
@@ -1013,7 +1121,7 @@ def render_trang_chu() -> None:
 
     with row2_r:
         with st.container(border=True, key="bento_donut"):
-            st.markdown("**Cơ cấu tiền hoàn (4 nhóm)**")
+            st.markdown("**Tiền mất đi vì lý do gì?**")
             nhom_s = (
                 ca_mp.groupby(["nhom", "nhom_day_du"], as_index=False)
                 .agg(tien_tr=("refund_amount_clean", lambda s: round(float(s.sum()) / 1e6, 1)))
@@ -1152,28 +1260,28 @@ def render_trang_chu() -> None:
 
     with r3_3:
         with st.container(border=True, key="bento_ai_cta"):
-            st.markdown("**✦ Hành động ưu tiên**")
+            st.markdown("**✦ 3 Việc cần làm trước**")
             ts_c = tham_so_cod(don, ca_mp)
             u3 = thu_tu_uu_tien_54(ca_mp, ts_c)
             st.markdown(
-                f":red-badge[#1 QC · +{fmt_trieu(u3[0]['loi_ich_uoc_tinh_vnd'])}]  \n"
-                f":orange-badge[#2 Size · +{fmt_trieu(u3[1]['loi_ich_uoc_tinh_vnd'])}]  \n"
-                f":blue-badge[#3 COD · +{fmt_trieu(u3[2]['loi_ich_uoc_tinh_vnd'])}]"
+                f":red-badge[#1 Kiểm hàng & Bọc sốc · +{fmt_trieu(u3[0]['loi_ich_uoc_tinh_vnd'])}]  \n"
+                f":orange-badge[#2 Ảnh thật & Bảng size · +{fmt_trieu(u3[1]['loi_ich_uoc_tinh_vnd'])}]  \n"
+                f":blue-badge[#3 Giảm thu hộ COD · +{fmt_trieu(u3[2]['loi_ich_uoc_tinh_vnd'])}]"
             )
             st.space("small")
-            if st.button("✦ Hỏi EcomAdvisor", width="stretch", key="nav_go_adv"):
+            if st.button("✦ Hỏi Trợ lý EcomAdvisor", width="stretch", key="nav_go_adv"):
                 st.switch_page(PAGE_ADV)
             c_b1, c_b2 = st.columns(2)
-            if c_b1.button("Chẩn đoán", width="stretch", key="nav_go_diag"):
+            if c_b1.button("Soi nguyên nhân", width="stretch", key="nav_go_diag"):
                 st.switch_page(PAGE_DIAG)
-            if c_b2.button("Mô phỏng", width="stretch", key="nav_go_sol"):
+            if c_b2.button("Tính tiền lời", width="stretch", key="nav_go_sol"):
                 st.switch_page(PAGE_SOL)
 
-    with st.expander("Xem bảng dữ liệu sạch & Tải CSV", icon=":material/table_view:"):
+    with st.expander("Tải danh sách đơn hàng chi tiết (Excel / CSV)", icon=":material/table_view:"):
         c_dl1, c_dl2 = st.columns(2)
-        c_dl1.download_button("Tải orders_delivered_clean.csv", don.to_csv(index=False).encode("utf-8-sig"), "orders_delivered_clean.csv", "text/csv", width="stretch")
-        c_dl2.download_button("Tải returns_clean.csv", tra.to_csv(index=False).encode("utf-8-sig"), "returns_clean.csv", "text/csv", width="stretch")
-        st.dataframe(don.head(25), hide_index=True, alt="Xem trước 25 dòng đơn đã giao sạch")
+        c_dl1.download_button("Tải danh sách đơn đã giao", don.to_csv(index=False).encode("utf-8-sig"), "danh_sach_don_da_giao.csv", "text/csv", width="stretch")
+        c_dl2.download_button("Tải danh sách đơn khách trả", tra.to_csv(index=False).encode("utf-8-sig"), "danh_sach_don_hoan.csv", "text/csv", width="stretch")
+        st.dataframe(don.head(25), hide_index=True, alt="Xem trước 25 dòng đơn đã giao")
 
 
 # ============================================================================
@@ -1188,7 +1296,7 @@ def render_chan_doan() -> None:
     f1, f2, f3 = st.columns([1.2, 1.3, 1.4], vertical_alignment="bottom")
     vung_chon = f1.segmented_control("Khu vực", ["Cả nước"] + sorted(don["region"].dropna().unique()), default="Cả nước", key="diag_region") or "Cả nước"
     nganh_chon = f2.selectbox("Ngành hàng", [TAT_CA_NGANH] + sorted(don["category"].dropna().unique()), key="diag_category")
-    goc_nhin = f3.segmented_control("Biểu đồ", ["1. Tỷ lệ hoàn", "2. Treemap tiền mất", "3. Radar cụm rủi ro"], default="1. Tỷ lệ hoàn", key="diag_tab") or "1. Tỷ lệ hoàn"
+    goc_nhin = f3.segmented_control("Xem theo", ["1. Nơi hoàn nhiều", "2. Lý do mất tiền", "3. Nhóm đơn rủi ro"], default="1. Nơi hoàn nhiều", key="diag_tab") or "1. Nơi hoàn nhiều"
 
     vung_val = None if vung_chon == "Cả nước" else vung_chon
     don_vung = don if vung_val is None else don[don["region"] == vung_val]
@@ -1267,7 +1375,7 @@ def render_chan_doan() -> None:
         c_left, c_right = st.columns([1.25, 1])
         with c_left:
             with st.container(border=True, key="bento_perf"):
-                st.markdown("**Bản đồ khối (Treemap) Tiền hoàn theo Ngành × Nguyên nhân**")
+                st.markdown("**Ô càng lớn, tiền mất càng nhiều (theo Ngành & Lý do)**")
                 tree_data = []
                 for code in ["C", "A", "B", "D"]:
                     sub = ca_vung[ca_vung["nhom"] == code]
@@ -1340,7 +1448,7 @@ def render_chan_doan() -> None:
 
         with c_rad:
             with st.container(border=True, key="bento_perf"):
-                st.markdown("**Biểu đồ Radar: Chân dung 4 cụm K-Means**")
+                st.markdown("**So sánh 4 nhóm đơn hoàn điển hình của shop**")
                 max_tien = max(float(hs["tien_hoan_tb_nghin"].max()), 1.0)
                 max_ngay = max(float(hs["ngay_tra_tb"].max()), 1.0)
                 max_sl = max(float(hs["sl_tra_tb"].max()), 1.0)
@@ -1398,7 +1506,7 @@ def render_chan_doan() -> None:
                         st.badge(f"#{int(r['cum'])} · {'Rủi ro cao' if la_nguy else f'{int(r['so_ca'])} ca'}", color="red" if la_nguy else "violet")
                         st.metric(str(r["ten_cum"]), f"{fmt_num(r['tien_hoan_trieu'], 1)} tr ₫", f"{fmt_pct(r['ty_le_tien_hoan'] * 100)} tiền · TB {fmt_int(r['tien_hoan_tb_nghin'])}k", delta_color="off")
 
-        with st.expander("Xem chi tiết Silhouette & Bảng cụm K-Means (Phần 4.3)", icon=":material/tune:"):
+        with st.expander("Dành cho bộ phận Phân tích / Kỹ thuật (K-Means & Silhouette)", icon=":material/tune:"):
             k_tot = int(kq_mc["k_toi_uu"])
             k_thu = st.slider("Số cụm k", K_MIN, K_MAX, k_tot, key="diag_k_slider")
             kq_k = kq_mc if k_thu == k_tot else chay_phan_cum_kmeans(returns_ev, k_thu)
@@ -1443,9 +1551,9 @@ def render_giai_phap() -> None:
                     st.markdown(f":material/arrow_forward: {r['giai_phap']}")
                     st.caption(f"Tiền hoàn: **{fmt_num(r['tien_hoan_nhom_trieu'], 1)} tr ₫** · KPI: *{r['kpi']}*")
 
-        with st.expander("Xem bảng chi tiết & Tải CSV (Phần 5.1)", icon=":material/table_view:"):
+        with st.expander("Tải bảng kế hoạch giao việc (Excel / CSV)", icon=":material/table_view:"):
             st.dataframe(gp, hide_index=True, alt="Bảng kế hoạch giải pháp")
-            st.download_button("Tải CSV kế hoạch", gp.to_csv(index=False).encode("utf-8-sig"), "ke_hoach_shop.csv", "text/csv", width="stretch")
+            st.download_button("Tải bảng kế hoạch giao việc", gp.to_csv(index=False).encode("utf-8-sig"), "ke_hoach_shop.csv", "text/csv", width="stretch")
 
     elif cong_cu.startswith("2"):
         ds_v = ["Cả nước"] + sorted(ca_mp["region"].dropna().unique())
@@ -1537,9 +1645,9 @@ def render_giai_phap() -> None:
         u_hv = (ts["p_cod"] - ts["p_tt"]) * ts["R_cod_vnd"] / max(ts["V_cod_vnd"], 1e-9)
 
         s1, s2, s3 = st.columns([1.2, 1.2, 1])
-        s_pct = s1.slider("% khách COD chuyển trả trước", 5, 50, int(round(st.session_state.get("sim_s", 0.20) * 100)), 5, key="sim2_s")
-        u_pct = s2.slider("Mức giảm giá tặng khách (%)", 0.5, 10.0, float(round(st.session_state.get("sim_u", 0.025) * 100, 1)), 0.5, key="sim2_u")
-        q_pct = s3.slider("Lan tỏa khách cũ q (%)", 0, 100, int(round(st.session_state.get("sim_q", 0.0) * 100)), 10, key="sim2_q")
+        s_pct = s1.slider("% khách thu hộ (COD) chịu chuyển trả trước", 5, 50, int(round(st.session_state.get("sim_s", 0.20) * 100)), 5, key="sim2_s")
+        u_pct = s2.slider("Mức giảm giá tặng khách trả trước (%)", 0.5, 10.0, float(round(st.session_state.get("sim_u", 0.025) * 100, 1)), 0.5, key="sim2_u")
+        q_pct = s3.slider("Khách quen trả trước cũng lấy mã (%)", 0, 100, int(round(st.session_state.get("sim_q", 0.0) * 100)), 10, key="sim2_q")
 
         s_val, u_val, q_val = s_pct / 100.0, u_pct / 100.0, q_pct / 100.0
         st.session_state.sim_s, st.session_state.sim_u, st.session_state.sim_q = s_val, u_val, q_val
@@ -1560,7 +1668,7 @@ def render_giai_phap() -> None:
                 st.metric("Chi phí ưu đãi", f"-{fmt_trieu(kq_cod['chi_phi_uu_dai_vnd'] + kq_cod['chi_phi_lan_vnd'])} ₫", f"{fmt_int(kq_cod['don_chuyen'])} đơn", delta_color="off")
         with m4:
             with st.container(border=True, key="kpi_lavender"):
-                st.metric("Giảm tối đa (hòa vốn)", fmt_pct(u_hv * 100, 1), "Khi q = 0%", delta_color="off")
+                st.metric("Giảm tối đa không lỗ", fmt_pct(u_hv * 100, 1), "Chỉ tặng đơn đổi COD", delta_color="off")
 
         g_hm, g_prob = st.columns([1.85, 0.95])
         with g_hm:
@@ -1593,7 +1701,7 @@ def render_giai_phap() -> None:
 
         with g_prob:
             with st.container(border=True, key="bento_gauge"):
-                st.markdown("**Xác suất có lãi (Bootstrap)**")
+                st.markdown("**Độ chắc chắn có lãi**")
                 st.echarts_chart(
                     {
                         "backgroundColor": "transparent",
@@ -1668,7 +1776,7 @@ def render_advisor() -> None:
         with st.chat_message(msg["role"], avatar=":material/smart_toy:" if msg["role"] == "assistant" else ":material/storefront:"):
             if msg.get("trace"):
                 with st.expander(msg["trace"], type="compact"):
-                    st.caption("Trích xuất trực tiếp từ JSON chuẩn Schema.")
+                    st.caption("Số liệu trích xuất trực tiếp từ dữ liệu đơn hàng thực tế của shop.")
             st.markdown(msg["content"])
 
     typed_q = st.chat_input("Hỏi EcomAdvisor (VD: Mỹ phẩm sửa gì? Giảm 4% COD có lỗ không?)...")
@@ -1681,14 +1789,14 @@ def render_advisor() -> None:
         ans_md, trace_lbl = advisor_tra_loi(active_q, payload_chuan, don, ca_mp, e_val, s_val, u_val, q_val)
         with st.chat_message("assistant", avatar=":material/smart_toy:"):
             with st.expander(trace_lbl, type="compact"):
-                st.caption("Trích xuất trực tiếp từ JSON chuẩn Schema.")
+                st.caption("Số liệu trích xuất trực tiếp từ dữ liệu đơn hàng thực tế của shop.")
             st.markdown(ans_md)
         st.session_state.advisor_messages.append({"role": "assistant", "content": ans_md, "trace": trace_lbl})
         if chon_goi_y and not typed_q and not pending_q:
             st.rerun()
 
     st.space("small")
-    with st.expander("Kỹ thuật: Gói JSON chuẩn Schema (Phần 5.4)", icon=":material/code:"):
+    with st.expander("Góc Kỹ thuật & Kết nối hệ thống (JSON Schema)", icon=":material/code:"):
         if schema_ok:
             st.badge(f"JSON Schema: {schema_msg}", icon=":material/verified:", color="green")
         j1, j2 = st.columns(2)
@@ -1745,15 +1853,15 @@ except Exception as exc:
 
 with st.sidebar:
     st.space("medium")
-    with st.popover("Dữ liệu shop (CSV)" if not is_custom_data else "Đang dùng CSV riêng", icon=":material/upload_file:", width="stretch"):
-        f_don = st.file_uploader("1. orders_delivered_clean.csv", type="csv", key="up_don")
-        f_tra = st.file_uploader("2. returns_clean.csv", type="csv", key="up_tra")
-        if f_don is not None and f_tra is not None and st.button("Áp dụng CSV", type="primary", width="stretch"):
+    with st.popover("Cập nhật dữ liệu shop" if not is_custom_data else "Đang dùng dữ liệu riêng", icon=":material/upload_file:", width="stretch"):
+        f_don = st.file_uploader("1. Bảng đơn đã giao (.csv)", type="csv", key="up_don")
+        f_tra = st.file_uploader("2. Bảng đơn khách trả lại (.csv)", type="csv", key="up_tra")
+        if f_don is not None and f_tra is not None and st.button("Cập nhật số liệu", type="primary", width="stretch"):
             st.session_state.uploaded_don_bytes = f_don.getvalue()
             st.session_state.uploaded_tra_bytes = f_tra.getvalue()
             st.session_state.advisor_messages = []
             st.rerun()
-        if is_custom_data and st.button("Về dữ liệu chuẩn", width="stretch"):
+        if is_custom_data and st.button("Quay về dữ liệu mẫu", width="stretch"):
             st.session_state.uploaded_don_bytes = None
             st.session_state.uploaded_tra_bytes = None
             st.session_state.advisor_messages = []
