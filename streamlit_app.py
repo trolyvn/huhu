@@ -151,28 +151,40 @@ def inject_modern_dark_styles() -> None:
             font-weight: 600 !important;
         }
 
-        /* KHẮC PHỤC TRIỆT ĐỂ Ô NHẬP LIỆU, SELECTBOX & DANH SÁCH XỔ XUỐNG */
+        /* KHẮC PHỤC TRIỆT ĐỂ MỌI Ô NHẬP LIỆU (NỀN ĐẶC 100% KHÔNG TRONG SUỐT) */
+        [data-testid="stTextInputRootElement"],
+        [data-testid="stTextInputRootElement"] > div,
         [data-baseweb="input"],
         [data-baseweb="base-input"],
         [data-baseweb="select"] > div {
             background-color: #1A1524 !important;
-            border: 1px solid rgba(216, 180, 226, 0.28) !important;
+            border: 1px solid rgba(216, 180, 226, 0.30) !important;
             color: #FFFFFF !important;
             border-radius: 12px !important;
         }
+        .stApp input,
+        .stApp textarea,
+        [data-testid="stTextInputRootElement"] input,
         [data-baseweb="input"] input,
-        [data-baseweb="base-input"] input,
+        [data-baseweb="base-input"] input {
+            background-color: #1A1524 !important;
+            color: #FFFFFF !important;
+            caret-color: #C89EC4 !important;
+            -webkit-text-fill-color: #FFFFFF !important;
+        }
+        .stApp input::placeholder,
+        .stApp textarea::placeholder,
+        [data-testid="stTextInputRootElement"] input::placeholder,
+        [data-baseweb="input"] input::placeholder {
+            color: #9E95A8 !important;
+            -webkit-text-fill-color: #9E95A8 !important;
+        }
         [data-baseweb="select"] span,
         [data-baseweb="select"] div,
         [data-baseweb="select"] svg {
             color: #FFFFFF !important;
             fill: #C89EC4 !important;
             -webkit-text-fill-color: #FFFFFF !important;
-        }
-        [data-baseweb="input"] input::placeholder,
-        [data-baseweb="base-input"] input::placeholder {
-            color: #9E95A8 !important;
-            -webkit-text-fill-color: #9E95A8 !important;
         }
         [data-baseweb="popover"],
         [data-baseweb="menu"],
@@ -282,11 +294,17 @@ def inject_modern_dark_styles() -> None:
             border: 1px solid rgba(251, 113, 133, 0.36) !important;
             border-radius: 14px !important;
         }
+        .st-key-quick_ask_input [data-testid="stTextInputRootElement"],
+        .st-key-quick_ask_input [data-baseweb="input"],
+        .st-key-quick_ask_input [data-baseweb="base-input"],
         .st-key-quick_ask_input input {
             border-radius: 999px !important;
-            background-color: rgba(255, 255, 255, 0.06) !important;
-            border: 1px solid rgba(216, 180, 226, 0.28) !important;
-            color: #F5F2F8 !important;
+            background-color: #1A1524 !important;
+            border-color: rgba(216, 180, 226, 0.34) !important;
+            color: #FFFFFF !important;
+            -webkit-text-fill-color: #FFFFFF !important;
+        }
+        .st-key-quick_ask_input input {
             padding-left: 16px !important;
         }
         .st-key-nav_go_adv button {
