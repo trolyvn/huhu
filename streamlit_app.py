@@ -58,6 +58,21 @@ ECHARTS_TOOLTIP = {
 }
 
 
+def render_dark_echarts(spec: dict, *, height: int, alt: str) -> None:
+    """Vẽ ECharts với theme=None và tắt hẳn viền trắng Light Mode để chữ mảnh, sắc nét trên nền tối."""
+    opt = dict(spec)
+    opt["backgroundColor"] = "transparent"
+    opt.setdefault("textStyle", {})
+    opt["textStyle"] = {
+        "fontFamily": "Inter, -apple-system, BlinkMacSystemFont, sans-serif",
+        "color": "#E5DFEC",
+        "textBorderWidth": 0,
+        "textBorderColor": "transparent",
+        **opt["textStyle"],
+    }
+    st.echarts_chart(opt, height=height, theme=None, alt=alt)
+
+
 def inject_modern_dark_styles() -> None:
     """Khóa nền tối Dark Obsidian & chữ trắng sắc nét ngay trong 1 file (kể cả khi thiếu .streamlit/config.toml)."""
     st.html(
@@ -1231,7 +1246,7 @@ def render_trang_chu() -> None:
                     }
                 ]
 
-            st.echarts_chart(
+            render_dark_echarts(
                 {
                     "backgroundColor": "transparent",
                     "tooltip": {"trigger": "axis", **ECHARTS_TOOLTIP},
@@ -1253,7 +1268,7 @@ def render_trang_chu() -> None:
                 .agg(tien_tr=("refund_amount_clean", lambda s: round(float(s.sum()) / 1e6, 1)))
                 .sort_values("tien_tr", ascending=False)
             )
-            st.echarts_chart(
+            render_dark_echarts(
                 {
                     "backgroundColor": "transparent",
                     "tooltip": {"trigger": "item", "formatter": "{b}: <b>{c} tr</b> ({d}%)", **ECHARTS_TOOLTIP},
@@ -1294,7 +1309,7 @@ def render_trang_chu() -> None:
     with r3_1:
         with st.container(border=True, key="bento_gauge"):
             st.markdown("**Tỷ lệ giữ đơn thành công**")
-            st.echarts_chart(
+            render_dark_echarts(
                 {
                     "backgroundColor": "transparent",
                     "series": [
@@ -1351,7 +1366,7 @@ def render_trang_chu() -> None:
             cur_vals = [round(float(x) / 1e6, 1) for x in top_ng["refund_amount_clean"].tolist()]
             tgt_vals = [round(v * 0.8, 1) for v in cur_vals]
 
-            st.echarts_chart(
+            render_dark_echarts(
                 {
                     "backgroundColor": "transparent",
                     "tooltip": {"trigger": "axis", **ECHARTS_TOOLTIP},
@@ -1465,7 +1480,7 @@ def render_chan_doan() -> None:
             if not b41.empty:
                 tb = round(float(df_x["is_returned"].mean() * 100), 1)
                 b41_r = b41.iloc[::-1]
-                st.echarts_chart(
+                render_dark_echarts(
                     {
                         "backgroundColor": "transparent",
                         "tooltip": {"trigger": "axis", **ECHARTS_TOOLTIP},
@@ -1486,8 +1501,29 @@ def render_chan_doan() -> None:
                                     }
                                     for _, r in b41_r.iterrows()
                                 ],
-                                "label": {"show": True, "position": "right", "formatter": "{c}%", "color": "#F5F2F8", "fontWeight": "bold"},
-                                "markLine": {"symbol": "none", "lineStyle": {"color": "#FBBF24", "width": 2, "type": "dashed"}, "data": [{"xAxis": tb}]},
+                                "label": {
+                                    "show": True,
+                                    "position": "right",
+                                    "formatter": "{c}%",
+                                    "color": "#FFFFFF",
+                                    "fontWeight": 600,
+                                    "backgroundColor": "#14101B",
+                                    "padding": [2, 6],
+                                    "borderRadius": 4,
+                                    "textBorderWidth": 0,
+                                },
+                                "markLine": {
+                                    "symbol": "none",
+                                    "z": 1,
+                                    "lineStyle": {"color": "#FBBF24", "width": 2, "type": "dashed"},
+                                    "label": {
+                                        "formatter": "TB {c}%",
+                                        "color": "#FBBF24",
+                                        "fontWeight": 600,
+                                        "textBorderWidth": 0,
+                                    },
+                                    "data": [{"xAxis": tb}],
+                                },
                             }
                         ],
                     },
@@ -1518,7 +1554,7 @@ def render_chan_doan() -> None:
                             "children": children,
                         }
                     )
-                st.echarts_chart(
+                render_dark_echarts(
                     {
                         "backgroundColor": "transparent",
                         "tooltip": {"formatter": "{b}: <b>{c} tr ₫</b>", **ECHARTS_TOOLTIP},
@@ -1550,7 +1586,7 @@ def render_chan_doan() -> None:
                 )
                 b4["pct_ca"] = (b4["so_ca"] / max(tong_ca, 1) * 100).round(1)
                 b4["pct_tien"] = (b4["tien_tr"] / max(tong_tr, 1e-9) * 100).round(1)
-                st.echarts_chart(
+                render_dark_echarts(
                     {
                         "backgroundColor": "transparent",
                         "tooltip": {"trigger": "axis", **ECHARTS_TOOLTIP},
@@ -1595,7 +1631,7 @@ def render_chan_doan() -> None:
                     }
                     for i, (_, r) in enumerate(hs.iterrows())
                 ]
-                st.echarts_chart(
+                render_dark_echarts(
                     {
                         "backgroundColor": "transparent",
                         "tooltip": ECHARTS_TOOLTIP,
@@ -1717,7 +1753,7 @@ def render_giai_phap() -> None:
             with st.container(border=True, key="bento_perf"):
                 st.markdown("**Tiết kiệm theo 4 khâu (tr ₫)**")
                 df_rev = df_sorted.iloc[::-1]
-                st.echarts_chart(
+                render_dark_echarts(
                     {
                         "backgroundColor": "transparent",
                         "tooltip": {"trigger": "axis", **ECHARTS_TOOLTIP},
@@ -1743,7 +1779,7 @@ def render_giai_phap() -> None:
                 st.markdown("**Top 8 điểm nóng (Vùng × Ngành)**")
                 nong = diem_nong_tiet_kiem(ca_mp, e_val).head(8).iloc[::-1]
                 if not nong.empty:
-                    st.echarts_chart(
+                    render_dark_echarts(
                         {
                             "backgroundColor": "transparent",
                             "tooltip": {"trigger": "axis", **ECHARTS_TOOLTIP},
@@ -1807,7 +1843,7 @@ def render_giai_phap() -> None:
                         v_tr = round(float(cod_thuc_te(don, ts, sv, uv, q_val)["loi_ich_thuc_vnd"]) / 1e6, 1)
                         max_abs = max(max_abs, abs(v_tr))
                         hm_data.append([xi, yi, v_tr])
-                st.echarts_chart(
+                render_dark_echarts(
                     {
                         "backgroundColor": "transparent",
                         "tooltip": {"position": "top", **ECHARTS_TOOLTIP},
@@ -1828,7 +1864,7 @@ def render_giai_phap() -> None:
         with g_prob:
             with st.container(border=True, key="bento_gauge"):
                 st.markdown("**Độ chắc chắn có lãi**")
-                st.echarts_chart(
+                render_dark_echarts(
                     {
                         "backgroundColor": "transparent",
                         "series": [
