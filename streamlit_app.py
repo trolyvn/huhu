@@ -87,16 +87,16 @@ def inject_modern_dark_styles() -> None:
         [data-testid="stCaptionContainer"] * {
             color: #A89FB5 !important;
         }
-        /* Nút bấm & Selectbox tối màu đồng bộ */
+        /* Nút bấm phụ & chính đồng bộ nền tối */
         .stApp button[kind="secondary"] {
-            background-color: rgba(255, 255, 255, 0.06) !important;
-            border: 1px solid rgba(216, 180, 226, 0.22) !important;
+            background-color: #1A1524 !important;
+            border: 1px solid rgba(216, 180, 226, 0.24) !important;
             color: #F5F2F8 !important;
             border-radius: 999px !important;
         }
         .stApp button[kind="secondary"]:hover {
-            background-color: rgba(200, 158, 196, 0.18) !important;
-            border-color: rgba(200, 158, 196, 0.45) !important;
+            background-color: rgba(200, 158, 196, 0.22) !important;
+            border-color: rgba(200, 158, 196, 0.50) !important;
         }
         .stApp button[kind="primary"] {
             background: linear-gradient(90deg, #C89EC4 0%, #8B5CF6 100%) !important;
@@ -104,6 +104,120 @@ def inject_modern_dark_styles() -> None:
             font-weight: 700 !important;
             border: none !important;
             border-radius: 999px !important;
+        }
+        .stApp button[kind="primary"] * {
+            color: #0D0A10 !important;
+        }
+
+        /* KHẮC PHỤC TRIỆT ĐỂ NỀN TRẮNG Ở SEGMENTED CONTROL & PILLS */
+        [data-testid="stButtonGroup"] button,
+        [data-testid="stBaseButton-segmented_control"],
+        [data-testid="stBaseButton-pills"] {
+            background-color: #1A1524 !important;
+            color: #E5DFEC !important;
+            border: 1px solid rgba(216, 180, 226, 0.24) !important;
+        }
+        [data-testid="stButtonGroup"] button *,
+        [data-testid="stBaseButton-segmented_control"] *,
+        [data-testid="stBaseButton-pills"] * {
+            color: #E5DFEC !important;
+        }
+        [data-testid="stBaseButton-segmented_controlActive"],
+        [data-testid="stBaseButton-pillsActive"],
+        [data-testid="stButtonGroup"] button[aria-checked="true"],
+        [data-testid="stButtonGroup"] button[aria-pressed="true"] {
+            background: linear-gradient(90deg, rgba(200, 158, 196, 0.32) 0%, rgba(139, 92, 246, 0.32) 100%) !important;
+            color: #FFFFFF !important;
+            border: 1px solid #C89EC4 !important;
+        }
+        [data-testid="stBaseButton-segmented_controlActive"] *,
+        [data-testid="stBaseButton-pillsActive"] * {
+            color: #FFFFFF !important;
+            font-weight: 600 !important;
+        }
+
+        /* KHẮC PHỤC TRIỆT ĐỂ Ô NHẬP LIỆU, SELECTBOX & DANH SÁCH XỔ XUỐNG */
+        [data-baseweb="input"],
+        [data-baseweb="base-input"],
+        [data-baseweb="select"] > div {
+            background-color: #1A1524 !important;
+            border: 1px solid rgba(216, 180, 226, 0.28) !important;
+            color: #FFFFFF !important;
+            border-radius: 12px !important;
+        }
+        [data-baseweb="input"] input,
+        [data-baseweb="base-input"] input,
+        [data-baseweb="select"] span,
+        [data-baseweb="select"] div,
+        [data-baseweb="select"] svg {
+            color: #FFFFFF !important;
+            fill: #C89EC4 !important;
+            -webkit-text-fill-color: #FFFFFF !important;
+        }
+        [data-baseweb="input"] input::placeholder,
+        [data-baseweb="base-input"] input::placeholder {
+            color: #9E95A8 !important;
+            -webkit-text-fill-color: #9E95A8 !important;
+        }
+        [data-baseweb="popover"],
+        [data-baseweb="menu"],
+        ul[role="listbox"] {
+            background-color: #1A1524 !important;
+            border: 1px solid rgba(216, 180, 226, 0.28) !important;
+        }
+        li[role="option"] {
+            background-color: #1A1524 !important;
+            color: #F5F2F8 !important;
+        }
+        li[role="option"]:hover,
+        li[role="option"][aria-selected="true"] {
+            background-color: rgba(200, 158, 196, 0.22) !important;
+            color: #FFFFFF !important;
+        }
+
+        /* KHẮC PHỤC TRIỆT ĐỂ KHUNG CHAT ĐÁY TRANG (st.chat_input) & AVATAR AI */
+        [data-testid="stBottom"],
+        [data-testid="stBottom"] > div,
+        [data-testid="stBottomBlockContainer"] {
+            background-color: #0D0A10 !important;
+            border-top: 1px solid rgba(216, 180, 226, 0.14) !important;
+        }
+        [data-testid="stChatInput"],
+        [data-testid="stChatInput"] > div,
+        [data-testid="stChatInput"] [data-baseweb="textarea"] {
+            background-color: #1A1524 !important;
+            border: 1px solid rgba(216, 180, 226, 0.34) !important;
+            border-radius: 16px !important;
+        }
+        [data-testid="stChatInput"] textarea {
+            background-color: #1A1524 !important;
+            color: #FFFFFF !important;
+            caret-color: #C89EC4 !important;
+            -webkit-text-fill-color: #FFFFFF !important;
+        }
+        [data-testid="stChatInput"] textarea::placeholder {
+            color: #9E95A8 !important;
+            -webkit-text-fill-color: #9E95A8 !important;
+        }
+        [data-testid="stChatMessageAvatarAssistant"],
+        [data-testid="stChatMessageAvatarUser"] {
+            background-color: #241C32 !important;
+            color: #E9D5FF !important;
+            border: 1px solid rgba(216, 180, 226, 0.28) !important;
+        }
+        [data-testid="stExpander"] details,
+        [data-testid="stExpander"] summary {
+            background-color: #15111E !important;
+            color: #F5F2F8 !important;
+            border-color: rgba(216, 180, 226, 0.22) !important;
+        }
+        [data-testid="stSidebarNavLink"][aria-current="page"] {
+            background: linear-gradient(90deg, rgba(200, 158, 196, 0.26) 0%, rgba(139, 92, 246, 0.12) 100%) !important;
+            border-radius: 10px !important;
+        }
+        /* Thanh badge màu trong nền tối */
+        [data-testid="stMarkdownContainer"] span[style*="background"] {
+            color: #F5F2F8;
         }
         /* Thẻ Bento tối có ánh sáng góc nhẹ */
         .st-key-bento_card, .st-key-bento_perf, .st-key-bento_donut, .st-key-bento_gauge, .st-key-bento_capsule {
@@ -1009,8 +1123,20 @@ def render_trang_chu() -> None:
 
     render_topbar("Tổng quan", "Kinh doanh", show_ask=True)
     ti_le_don = max(round(100 / max(ty_le_tra, 0.1)), 1)
-    st.markdown(
-        f":orange-badge[:material/tips_and_updates: Tình hình nhanh: Cứ {ti_le_don} đơn giao thì có 1 đơn bị hoàn ({fmt_pct(ty_le_tra)}) — 2 khâu mất tiền nhiều nhất là Hàng lỗi/vỡ và Sai size]"
+    st.html(
+        f"""
+        <div style="
+            display: inline-block;
+            background: rgba(251, 191, 36, 0.14);
+            border: 1px solid rgba(251, 191, 36, 0.35);
+            color: #FDE68A;
+            border-radius: 999px;
+            padding: 5px 14px;
+            font-size: 13px;
+            font-weight: 500;
+            margin-bottom: 10px;
+        ">✦ Tình hình nhanh: Cứ {ti_le_don} đơn giao thì có 1 đơn bị hoàn ({fmt_pct(ty_le_tra)}) — 2 khâu mất tiền nhiều nhất là Hàng lỗi/vỡ và Sai size</div>
+        """
     )
 
     # Tính chuỗi tháng cho Sparklines & Dual-Wave Chart
@@ -1293,10 +1419,10 @@ def render_chan_doan() -> None:
 
     render_topbar("Chẩn đoán", "Hoàn Hàng", show_ask=True)
 
-    f1, f2, f3 = st.columns([1.2, 1.3, 1.4], vertical_alignment="bottom")
-    vung_chon = f1.segmented_control("Khu vực", ["Cả nước"] + sorted(don["region"].dropna().unique()), default="Cả nước", key="diag_region") or "Cả nước"
+    f1, f2, f3 = st.columns([1.15, 1.25, 1.5], vertical_alignment="bottom")
+    vung_chon = f1.segmented_control("Khu vực", ["Cả nước"] + sorted(don["region"].dropna().unique()), default="Cả nước", wrap=True, key="diag_region") or "Cả nước"
     nganh_chon = f2.selectbox("Ngành hàng", [TAT_CA_NGANH] + sorted(don["category"].dropna().unique()), key="diag_category")
-    goc_nhin = f3.segmented_control("Xem theo", ["1. Nơi hoàn nhiều", "2. Lý do mất tiền", "3. Nhóm đơn rủi ro"], default="1. Nơi hoàn nhiều", key="diag_tab") or "1. Nơi hoàn nhiều"
+    goc_nhin = f3.segmented_control("Xem theo", ["1. Nơi hoàn nhiều", "2. Lý do mất tiền", "3. Nhóm đơn rủi ro"], default="1. Nơi hoàn nhiều", wrap=True, key="diag_tab") or "1. Nơi hoàn nhiều"
 
     vung_val = None if vung_chon == "Cả nước" else vung_chon
     don_vung = don if vung_val is None else don[don["region"] == vung_val]
@@ -1758,7 +1884,7 @@ def render_advisor() -> None:
     }
 
     b_l, b_r = st.columns([3.2, 1.3], vertical_alignment="center")
-    chon_goi_y = b_l.pills("Hỏi nhanh:", list(GOI_Y.keys()), default=None, label_visibility="collapsed", key=f"adv_pills_{len(st.session_state.advisor_messages)}")
+    chon_goi_y = b_l.pills("Hỏi nhanh:", list(GOI_Y.keys()), default=None, wrap=True, label_visibility="collapsed", key=f"adv_pills_{len(st.session_state.advisor_messages)}")
     with b_r:
         with st.container(horizontal=True):
             st.download_button("Phiếu Kế Hoạch", phieu_md.encode("utf-8"), "Ke_Hoach_Shop.md", "text/markdown", icon=":material/assignment_turned_in:", type="primary", width="stretch")
