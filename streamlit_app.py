@@ -2,7 +2,7 @@
 
 Tích hợp 6+ dạng biểu đồ tương tác Apache ECharts (Dual-Wave Area, Glowing Ring Donut,
 Semi-Circle Arc Gauge, Capsule Background Bars, Treemap, Radar K-Means, Heatmap Lời/Lỗ),
-tối giản chữ tối đa và tích hợp trợ lý EcomAdvisor trong duy nhất 1 tệp `streamlit_app.py`.
+tối giản chữ tối đa và tích hợp Trợ lý phân tích tự động trong duy nhất 1 tệp `streamlit_app.py`.
 
 Chạy ứng dụng:
     streamlit run streamlit_app.py
@@ -1022,7 +1022,7 @@ def build_validated_json_payload(
 
 
 # ============================================================================
-# 5. BỘ NÃO TRỢ LÝ TƯ VẤN NGẮN GỌN ECOMADVISOR
+# 5. BỘ NÃO TRỢ LÝ PHÂN TÍCH TỰ ĐỘNG
 # ============================================================================
 def _bo_dau(text: str) -> str:
     return "".join(ch for ch in unicodedata.normalize("NFD", text.lower()) if unicodedata.category(ch) != "Mn").replace("đ", "d")
@@ -1043,7 +1043,7 @@ CATEGORY_KEYWORDS = {
 def tao_phieu_ke_hoach_md(payload: dict, ca_mp: pd.DataFrame) -> str:
     tq = payload["tong_quan"]
     lines = [
-        "# PHIẾU HÀNH ĐỘNG GIẢM HOÀN HÀNG – ECOMADVISOR",
+        "# PHIẾU HÀNH ĐỘNG GIẢM HOÀN HÀNG – TRỢ LÝ PHÂN TÍCH TỰ ĐỘNG",
         f"- Đơn giao: **{fmt_int(tq['so_don_giao'])}** | Đơn hoàn: **{fmt_int(tq['so_ca_tra'])}** (**{fmt_pct(tq['ty_le_tra_pct'])}**) | Tiền hoàn: **{fmt_trieu(tq['tien_hoan_vnd'])} ₫**",
         "",
         "## 3 Việc Ưu Tiên Ngay",
@@ -1112,7 +1112,7 @@ def advisor_tra_loi(cau_hoi: str, payload: dict, don: pd.DataFrame, ca_mp: pd.Da
 
 
 # ============================================================================
-# 6. HEADER TỐI GIẢN + THANH ASK ECOMADVISOR
+# 6. HEADER TỐI GIẢN + THANH HỎI TRỢ LÝ PHÂN TÍCH TỰ ĐỘNG
 # ============================================================================
 def render_topbar(white_txt: str, accent_txt: str, show_ask: bool = True) -> None:
     if show_ask:
@@ -1132,7 +1132,7 @@ def render_topbar(white_txt: str, accent_txt: str, show_ask: bool = True) -> Non
         with r_col:
             q_fast = st.text_input(
                 "Hỏi nhanh",
-                placeholder="✦ Hỏi EcomAdvisor...",
+                placeholder="✦ Hỏi Trợ lý phân tích tự động...",
                 label_visibility="collapsed",
                 key="quick_ask_input",
             )
@@ -1321,7 +1321,7 @@ def render_trang_chu() -> None:
                 alt="Biểu đồ vòng tròn cơ cấu tiền hoàn 4 nhóm nguyên nhân",
             )
 
-    # --- HÀNG 3: ARC GAUGE (TRÁI) + CAPSULE BARS HIỆN TẠI VS MỤC TIÊU (GIỮA) + ECOMADVISOR CTA (PHẢI) ---
+    # --- HÀNG 3: ARC GAUGE (TRÁI) + CAPSULE BARS HIỆN TẠI VS MỤC TIÊU (GIỮA) + TRỢ LÝ CTA (PHẢI) ---
     r3_1, r3_2, r3_3 = st.columns([0.95, 1.35, 1.0])
 
     with r3_1:
@@ -1428,7 +1428,7 @@ def render_trang_chu() -> None:
                 f":blue-badge[#3 Giảm thu hộ COD · +{fmt_trieu(u3[2]['loi_ich_uoc_tinh_vnd'])}]"
             )
             st.space("small")
-            if st.button("✦ Hỏi Trợ lý EcomAdvisor", width="stretch", key="nav_go_adv"):
+            if st.button("✦ Hỏi Trợ lý phân tích tự động", width="stretch", key="nav_go_adv"):
                 st.switch_page(PAGE_ADV)
             c_b1, c_b2 = st.columns(2)
             if c_b1.button("Soi nguyên nhân", width="stretch", key="nav_go_diag"):
@@ -1913,13 +1913,13 @@ def render_giai_phap() -> None:
 
 
 # ============================================================================
-# 10. TRANG 4 – TRỢ LÝ ECOMADVISOR (GỌN SẠCH · 1-CHẠM)
+# 10. TRANG 4 – TRỢ LÝ PHÂN TÍCH TỰ ĐỘNG (GỌN SẠCH · 1-CHẠM)
 # ============================================================================
 def render_advisor() -> None:
     bundle, _ = get_active_data()
     don, ca_mp, returns_ev = bundle["don"], bundle["ca_mp"], bundle["returns_ev"]
 
-    render_topbar("Trợ lý", "EcomAdvisor", show_ask=False)
+    render_topbar("Trợ lý", "Phân tích tự động", show_ask=False)
 
     e_val = float(st.session_state.get("sim_e", 0.20))
     s_val = float(st.session_state.get("sim_s", 0.20))
@@ -1950,7 +1950,7 @@ def render_advisor() -> None:
 
     if not st.session_state.advisor_messages and not pending_q:
         with st.chat_message("assistant", avatar=":material/smart_toy:"):
-            st.markdown("Chào Chủ Shop! Chọn nhanh một nút phía trên hoặc gõ tên ngành hàng / mức ưu đãi COD để **EcomAdvisor** trả lời ngay.")
+            st.markdown("Chào Chủ Shop! Chọn nhanh một nút phía trên hoặc gõ tên ngành hàng / mức ưu đãi COD để **Trợ lý phân tích tự động** trả lời ngay.")
 
     for msg in st.session_state.advisor_messages:
         with st.chat_message(msg["role"], avatar=":material/smart_toy:" if msg["role"] == "assistant" else ":material/storefront:"):
@@ -1959,7 +1959,7 @@ def render_advisor() -> None:
                     st.caption("Số liệu trích xuất trực tiếp từ dữ liệu đơn hàng thực tế của shop.")
             st.markdown(msg["content"])
 
-    typed_q = st.chat_input("Hỏi EcomAdvisor (VD: Mỹ phẩm sửa gì? Giảm 4% COD có lỗ không?)...")
+    typed_q = st.chat_input("Hỏi Trợ lý phân tích tự động (VD: Mỹ phẩm sửa gì? Giảm 4% COD có lỗ không?)...")
     active_q = pending_q or typed_q or (GOI_Y[chon_goi_y] if chon_goi_y else None)
 
     if active_q:
@@ -1999,7 +1999,7 @@ inject_modern_dark_styles()
 PAGE_HOME = st.Page(render_trang_chu, title="Trang chủ", icon=":material/home:", url_path="trang-chu", default=True)
 PAGE_DIAG = st.Page(render_chan_doan, title="Chẩn đoán hoàn hàng", icon=":material/query_stats:", url_path="chan-doan")
 PAGE_SOL = st.Page(render_giai_phap, title="Giải pháp & Tiết kiệm", icon=":material/savings:", url_path="giai-phap-tiet-kiem")
-PAGE_ADV = st.Page(render_advisor, title="EcomAdvisor", icon=":material/smart_toy:", url_path="ecom-advisor")
+PAGE_ADV = st.Page(render_advisor, title="Trợ lý phân tích tự động", icon=":material/smart_toy:", url_path="tro-ly-phan-tich")
 
 current_page = st.navigation([PAGE_HOME, PAGE_DIAG, PAGE_SOL, PAGE_ADV], position="sidebar")
 
